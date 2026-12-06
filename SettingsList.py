@@ -3,7 +3,6 @@ import difflib
 import json
 from collections.abc import Iterable
 from typing import TYPE_CHECKING, Optional, Any
-import os
 
 import Colors
 from Hints import hint_dist_list, hint_dist_tips, gossipLocations
