@@ -163,7 +163,7 @@ def calculate_width(words: list[list[TextCode]]):
     return words_width + spaces_width
 
 
-def get_character_width(character: str|int) -> int:
+def get_character_width(character: str) -> int:
     try:
         return character_table[character]
     except KeyError:
