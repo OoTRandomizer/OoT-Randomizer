@@ -261,8 +261,8 @@ ITEM_MESSAGES: list[tuple[int, str]] = [
     (0x9094, "\x08\x06\x28You have learned the\x01\x06\x2D\x05\x46Requiem of Spirit\x05\x40!"),
     (0x9095, "\x08\x06\x28You have learned the\x01\x06\x28\x05\x45Nocturne of Shadow\x05\x40!"),
     (0x9096, "\x08\x06\x28You have learned the\x01\x06\x32\x05\x44Prelude of Light\x05\x40!"),
-    # 0x9097 and 0x9098 unused
-    # 0x9099 used above
+    # 0x9098 unused
+    # 0x9097 and 0x9099 used above
     (0x909A, "\x08\x06\x15You've learned \x05\x43Zelda's Lullaby\x05\x40!"),
     (0x909B, "\x08\x06\x11You've learned \x05\x41Epona's Song\x05\x40!"),
     (0x909C, "\x08\x06\x14You've learned \x05\x42Saria's Song\x05\x40!"),
@@ -809,7 +809,7 @@ class Message:
 
     # applies whatever transformations we want to the dialogs
     def transform(self, replace_ending: bool = False, ending: Optional[TextCode] = None,
-                always_allow_skip: bool = True, speed_up_text: bool = True) -> None:
+                  always_allow_skip: bool = True, speed_up_text: bool = True) -> None:
         ending_codes = [0x02, 0x07, 0x0A, 0x0B, 0x0E, 0x10]
         box_breaks = [0x04, 0x0C]
         slows_text = [0x08, 0x09, 0x14]
@@ -820,7 +820,7 @@ class Message:
 
         # # speed the text
         if (speed_up_text
-            and self.id != 0x4078  # long recording scarecrow message after playback
+                and self.id != 0x4078  # long recording scarecrow message after playback
         ):
             text_codes.append(instant_text_code) # allow instant
 
@@ -1507,12 +1507,12 @@ def update_map_compass_messages(messages: list[Message], world: World):
                             if 'compass_boss_location' in world.settings.enhance_map_compass and world.settings.shuffle_bosses != 'off':
                                 boss_room = world.get_entrance(boss_entrance).connected_region.name
                                 compass_message = f"\x13\x75\x08You found the \x05\x41Compass\x05\x40 for\x01{dungeon_name}\x05\x40! In this dungeon,\x01{boss_textboxes[boss_room]}\x05\x40 lurks!\x09"
-                            update_message_by_id(messages, compass_id, compass_message, allow_duplicates=True)
+                                update_message_by_id(messages, compass_id, compass_message, allow_duplicates=True)
                     else:
                         if 'compass_boss_location' in world.settings.enhance_map_compass and world.settings.shuffle_bosses != 'off':
                             boss_room = world.get_entrance(boss_entrance).connected_region.name
                             compass_message = f"\x13\x75\x08You found the \x05\x41Compass\x05\x40 for\x01{dungeon_name}\x05\x40! In this dungeon,\x01{boss_textboxes[boss_room]}\x05\x40 lurks!\x09"
-                        update_message_by_id(messages, compass_id, compass_message, allow_duplicates=True)
+                            update_message_by_id(messages, compass_id, compass_message, allow_duplicates=True)
                 if maps_exist:
                     if 'map_dungeon_location' in world.settings.enhance_map_compass and world.settings.shuffle_dungeon_entrances != 'off':
                         dungeon_index = [i for i, c in enumerate(dungeon_entrances) if dungeon.name in c]
@@ -1525,4 +1525,4 @@ def update_map_compass_messages(messages: list[Message], world: World):
                     else:
                         if 'map_mq' in world.settings.enhance_map_compass and (world.settings.mq_dungeons_mode == 'random' or world.settings.mq_dungeons_count != 0 and world.settings.mq_dungeons_count != 12 and maps_exist):
                             map_message = f"\x13\x76\x08You found the \x05\x41Map\x05\x40 for\x01{dungeon_name}\x05\x40!\x01It\'s \x05{COLOR_MAP['Red'] + 'masterful' if world.dungeon_mq[dungeon.name] else COLOR_MAP['Green'] + 'ordinary'}\x05\x40!\x09"
-                        update_message_by_id(messages, map_id, map_message, allow_duplicates=True)
+                            update_message_by_id(messages, map_id, map_message, allow_duplicates=True)
