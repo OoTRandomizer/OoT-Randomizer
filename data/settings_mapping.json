@@ -14,7 +14,6 @@
           "settings": [
             "rom",
             "output_dir",
-            "language",
             "enable_distribution_file",
             "enable_cosmetic_file",
             "distribution_file",
@@ -43,7 +42,6 @@
           "col_span": 4,
           "row_span": [1,1,1],
           "settings": [
-            "language",
             "enable_distribution_file",
             "enable_cosmetic_file",
             "distribution_file",

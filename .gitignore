@@ -10,7 +10,6 @@
 /testlogs
 __pycache__
 ARCHIVE.bin
-property.json
 /.venv
 /.pytest_cache
 
