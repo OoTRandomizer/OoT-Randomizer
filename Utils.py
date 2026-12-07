@@ -51,9 +51,6 @@ def data_path(path: str = '') -> str:
 
     return os.path.join(data_path.cached_path, path)
 
-def lang_path(path: str = '') -> str:
-    return data_path(os.path.join('lang', path))
-
 
 def default_output_path(path: str) -> str:
     if path == '':

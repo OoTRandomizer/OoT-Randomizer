@@ -41,7 +41,6 @@
 #define NA_SE_SY_SET_FIRE_ARROW 0x483E
 
 #define FONT_CHAR_TEX_SIZE ((16 * 16) / 2) // 16x16 I4 texture
-#define MESSAGE_WIDE_CHAR_ZERO 0x824F // wide character for 0
 
 #define OFFSETOF(structure, member) ((size_t)&(((structure*)0)->member))
 
@@ -1288,7 +1287,7 @@ typedef struct {
 typedef struct {
     /* 0x0000 */ uint8_t      view[0x128];
     /* 0x0128 */ Font         font;
-    /* 0xE2B0 */ void*        textboxSegment; // original name: "fukidashiSegment"
+    /* 0xE2B0 */ uint8_t*     textboxSegment; // original name: "fukidashiSegment"
     /* 0xE2B4 */ char         unk_E2B4[0x4];
     /* 0xE2B8 */ void*        ocarinaStaff; // original name : "info"
     /* 0xE2BC */ char         unk_E2BC[0x3C];
@@ -1299,7 +1298,6 @@ typedef struct {
     /* 0xE2FE */ uint8_t      textBoxPos; // text box position
     /* 0xE300 */ int32_t      msgLength; // original name : "msg_data"
     /* 0xE304 */ uint8_t      msgMode; // original name: "msg_mode"
-    /* 0xE305 */ char         unk_E305[0x1];
     /* 0xE306 */ union {
         uint8_t      msgBufDecoded[200]; // decoded message buffer, may be smaller than this
         uint16_t     msgBufDecodedWide[100]; // decoded message buffer, may be smaller than this
