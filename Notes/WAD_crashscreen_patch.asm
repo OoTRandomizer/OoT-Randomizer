@@ -92,7 +92,7 @@
 
 .set updateControllerInput, 0x00062484 #(*controllerheap)
 
-.set ErrorDisplayDrawSetupMiddle, 0x00063490 + 0x1B4   #0x00063644
+.set ErrorDisplayDrawSetup, 0x00063490
 .set errorDisplayPrintMessage, 0x00063A64  #(**startUpStr string, int Y 78, ldarg, RGBA8* colour)
 .set errorDisplayPrint, 0x00063B8C
 .set errorDisplayShow, 0x00063E08
@@ -152,7 +152,7 @@
 #
 #.set updateControllerInput, 0x000623F4 #(*controllerheap)
 #
-#.set ErrorDisplayDrawSetupMiddle, 0x00063400 + 0x1B4
+#.set ErrorDisplayDrawSetup, 0x00063400
 #.set errorDisplayPrintMessage, 0x000639D4  #(**startUpStr string, int Y 78, ldarg, RGBA8* colour)
 #.set errorDisplayPrint, 0x00063AFC
 #.set errorDisplayShow, 0x00063D78
@@ -950,7 +950,7 @@ li r4, 7
 stw r3, 0x14(sp)  #GXColor for drawSetup
 li r5, 1
 li r3, 1
-b ErrorDisplayDrawSetupMiddle  - chunk0offset - $ #80063644
+b ErrorDisplayDrawSetup + 0x1B4 - chunk0offset - $ #Skip drawing the black box background
 nop
 
 #====================================
@@ -1779,10 +1779,10 @@ stw r5, WVCLoadLogoStrPointer@l(r3)
 li r5, 0x02
 stw r5, WVCLoadLogoStrCount@l(r3)
 
-lfs 3, chunk0offset + Float100@l(r4)
-fmul 2, 1, 3
-fctiwz 4, 2
-stfd 4, -0x10(sp)
+lfs f3, -0x7DC0(rtoc) #100.0f
+fmul f2, f1, f3
+fctiwz f4, f2
+stfd f4, -0x10(sp)
 lwz r4, -0x10+4(sp)
 
 stw r4, WVCLoadLogoStrVAarg@l(r3)
@@ -1894,6 +1894,7 @@ bl FindFuncFailHook + chunk0offset - chunk1offset
 #
 # if the debug display for this patch isn't needed anymore, 
 # a NOP will do the job in place of the branch.
+# emulator/cpu.c, line 12847, removing the "(end >= root->restore->nAddress1) &&" condition
 
 # replaces
 # 41800014
@@ -1904,6 +1905,7 @@ cpuDMAUpdateFunctionPatchEnd:
 
 
 # catch load-in percentage for rom
+# emulator/rom.c, line 450, replacing a call to simulatorShowLoad
 # replaces
 # 4bfc435d
 .org fn_80042C98 + 0xCC - chunk1offset
