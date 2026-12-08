@@ -26,6 +26,7 @@
 * Fix Bingo hints failing to generate when every bottle other than Ruto's Letter is a milk bottle.
 * Fix a potential generator failure when running multiple instances of the generator in parallel.
 * Fix dual hints hinting locations in precompleted dungeons
+* Fix a rare Wii VC crash
 
 ## Other changes
 * Python 3.9 through 3.12 are no longer supported.
