@@ -291,6 +291,7 @@ ITEM_MESSAGES: list[tuple[int, str]] = [
     (0x90B3, "\x08\x13\x58You got \x05\x41Deku Seeds\x05\x40!\x01Use these as bullets\x01for your Slingshot."),
     (0x90B4, "\x08You found a \x05\x41fairy\x05\x40!\x01Your health has been restored!"),
     (0x90B5, "\x08You found \x05\x43literally nothing\x05\x40!"),
+    (0x90B6, "\x08\x13\x1BYou found \x05\x41a letter in a bottle\x05\x40!\x01Somehow the letter flies out of\x01the bottle, directly to King Zora."),
 ]
 
 IMPORTANT_ITEM_MESSAGES: list[tuple[int, str]] = [
@@ -561,6 +562,9 @@ MISC_MESSAGES: list[tuple[int, tuple[str | bytearray, int]]] = [
     (0x045B, ("\x12\x68\x7AMweep", 0x23)),
     (0x045C, ("Come back when you have\x01your own bow and you'll get the\x01\x05\x41real prize\x05\x40!\x0E\x78", 0x00)),
     (0x045D, ("\x12\x68\x5F\x05\x44This game seems shady. Maybe\x01the \x05\x41eye of truth\x05\x44 will show the\x01way forward?\x0E\x78", 0x00)),
+    (0x045E, ("Equip it now?\x01\x01\x1B\x05\x42Yes\x01No\x05\x40", 0x00)),
+    (0x045F, ("\x08\x13\x3BYou got the \x05\x42Kokiri Sword\x05\x40!\x01Mido can sense you are ready and\x01opens the path to \x05\x42Deku Tree\x05\x44.", 0x00)),
+    (0x0460, ("\x08\x13\x3EYou got a \x05\x44Deku Shield\x05\x40!\x01Mido can sense you are ready and\x01opens the path to \x05\x42Deku Tree\x05\x44.", 0x00)),
     (0x6013, ("Hey, newcomer!\x04Want me to throw you in jail?\x01\x01\x1B\x05\x42No\x01Yes\x05\x40", 0x00)),
 ]
 
@@ -1326,6 +1330,7 @@ def shuffle_messages(messages: list[Message], except_hints: bool = True) -> list
         )
         shuffle_exempt = [
             0x045C,         # Adult shooting gallery helping message when the player wins without having a bow
+            0x045E,         # Equipment prompt
             0x208D,         # "One more lap!" for Cow in House race.
             0xFFFC,         # Character data from JP table used on title and file select screens
         ]

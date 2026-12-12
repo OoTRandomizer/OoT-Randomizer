@@ -7,6 +7,7 @@
 #include "bg_ice_shelter.h"
 #include "en_md.h"
 #include "bg_treemouth.h"
+#include "message.h"
 
 #define rupee_cap ((uint16_t*)0x800F8CEC)
 volatile uint8_t MAX_RUPEES = 0;
@@ -54,6 +55,7 @@ void give_tycoon_wallet(z64_file_t* save, int16_t arg1, int16_t arg2) {
 
 void give_biggoron_sword(z64_file_t* save, int16_t arg1, int16_t arg2) {
     save->bgs_flag = 1; // Set flag to make the sword durable
+    equip_biggoron_sword_message(save, arg1, arg2);
 }
 
 void give_bottle(z64_file_t* save, int16_t bottle_item_id, int16_t arg2) {
@@ -350,42 +352,29 @@ void move_mido_or_open_mouth() {
 }
 
 void handle_kokiri_sword(z64_file_t* save, int16_t item_id, int16_t arg2) {
-
-    if (!FAST_FOREST) {
-        return;
+    if (FAST_FOREST) {
+        bool mido_already_moved = save->event_chk_inf[0] & 0x10;
+        // If deku shield in inventory.
+        if (!mido_already_moved && CHECK_OWNED_EQUIP_ALT(1, 0)) {
+            save->event_chk_inf[0] |= 0x10; // "Showed Mido Sword & Shield"
+            move_mido_or_open_mouth();
+        }
     }
-    bool mido_already_moved = save->event_chk_inf[0] & 0x10;
-    if (mido_already_moved) {
-        return;
-    }
-    // If no deku shield in inventory.
-    if (!CHECK_OWNED_EQUIP_ALT(1, 0)) {
-        return;
-    }
-
-    save->event_chk_inf[0] |= 0x10; // "Showed Mido Sword & Shield"
-
-    move_mido_or_open_mouth();
+    equip_kokiri_sword_message(save, item_id, arg2);
 }
 
 void handle_deku_shield(z64_file_t* save, int16_t item_id, int16_t arg2) {
-
-    if (!FAST_FOREST) {
-        return;
+    if (FAST_FOREST) {
+        bool mido_already_moved = save->event_chk_inf[0] & 0x10;
+        // If kokiri sword in inventory.
+        if (!mido_already_moved && CHECK_OWNED_EQUIP_ALT(0, 0)) {
+            save->event_chk_inf[0] |= 0x10; // "Showed Mido Sword & Shield"
+            move_mido_or_open_mouth();
+        }
     }
-    bool mido_already_moved = save->event_chk_inf[0] & 0x10;
-    if (mido_already_moved) {
-        return;
-    }
-    // If no kokiri sword in inventory.
-    if (!CHECK_OWNED_EQUIP_ALT(0, 0)) {
-        return;
-    }
-
-    save->event_chk_inf[0] |= 0x10; // "Showed Mido Sword & Shield"
-
-    move_mido_or_open_mouth();
+    equip_deku_shield_message(save, item_id, arg2);
 }
+
 void unlock_ocarina_note(z64_file_t* save, int16_t arg1, int16_t arg2) {
     switch(arg1) {
         case 0:

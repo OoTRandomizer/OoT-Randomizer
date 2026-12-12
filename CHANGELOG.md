@@ -5,6 +5,7 @@
 * New option `Opens automatically with Letter` for the `Zora's Fountain` setting.
 * New option `Deku opens automatically` for the `Forest` setting.
 * New setting `Rupee Change` in SFX cosmetic randomization
+* New setting `Equipment Prompt` providing an in-game prompt to equip sword, shields, and tunics on pickup
 
 ## Bug fixes
 * Fix a crash that could occur on Wii VC when starting a cutscene while climbing a ladder.
