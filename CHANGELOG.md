@@ -6,6 +6,7 @@
 * New option `Deku opens automatically` for the `Forest` setting.
 * New setting `Rupee Change` in SFX cosmetic randomization
 * New setting `Equipment Prompt` providing an in-game prompt to equip sword, shields, and tunics on pickup
+* New option `Max Upgrade Items` for allowing the selected progressive items to give all its corresponding upgrades at the same time.
 
 ## Bug fixes
 * Fix a crash that could occur on Wii VC when starting a cutscene while climbing a ladder.
