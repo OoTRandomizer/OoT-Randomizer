@@ -251,12 +251,24 @@ class Song:
 
         # Else reduce the duration equitably.
         total_duration_to_cut = self.total_duration - duration
-        duration_to_cut_for_each_note = total_duration_to_cut // len(self.playback) + 1
+        notes_to_cut = []
+        notes_to_not_cut = []
+        while len(notes_to_cut) + len(notes_to_not_cut) != len(self.playback):
+            duration_to_cut_for_each_note = total_duration_to_cut // (len(self.playback) - len(notes_to_not_cut)) + 1
+            for note_index, note in enumerate(self.playback):
+                if note_index in notes_to_not_cut:
+                    continue
+                # Maintain 0x03 minimum note duration
+                if note['duration'] <= duration_to_cut_for_each_note + 0x02:
+                    notes_to_not_cut.append(note_index)
+                    if len(notes_to_not_cut) == len(self.playback):
+                        raise ShuffleError('Could not fix song duration')
+                    notes_to_cut = []
+                    break
+                notes_to_cut.append(note_index)
         for note_index, note in enumerate(self.playback):
-            # Maintain 0x03 minimum note duration
-            if note['duration'] <= duration_to_cut_for_each_note + 0x02:
-                raise ShuffleError('Could not fix song duration')
-            note['duration'] -= duration_to_cut_for_each_note
+            if note_index in notes_to_cut:
+                note['duration'] -= duration_to_cut_for_each_note
         # Need to run this now to update total_duration, even
         # if the song is extended later and recalculates playback_data.
         self.format_playback_data()

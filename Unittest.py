@@ -1166,6 +1166,7 @@ class TestRandomOcarinaSongs(unittest.TestCase):
         song.increase_duration_to(0x90)
         self.assertEqual(song.total_duration, 0x90)
         self.assertGreaterEqual(song.playback[-1]['duration'], 0x03)
+        self.assertTrue(all(note['duration'] >= 0x03 for note in song.playback))
 
     def test_playback_extension_multiple_note_lengths(self):
         song = Song()
@@ -1180,6 +1181,7 @@ class TestRandomOcarinaSongs(unittest.TestCase):
         song.increase_duration_to(0x98)
         self.assertEqual(song.total_duration, 0x98)
         self.assertGreaterEqual(song.playback[-1]['duration'], 0x03)
+        self.assertTrue(all(note['duration'] >= 0x03 for note in song.playback))
 
     def test_playback_reduction_min_note_length(self):
         song = Song()
@@ -1191,7 +1193,8 @@ class TestRandomOcarinaSongs(unittest.TestCase):
             {'note': 0x1, 'duration': 0x8, 'volume': 0x40},
         ]
         song.format_playback_data()
-        self.assertRaises(ShuffleError, song.fix_song_duration, 0x10)
+        song.fix_song_duration(0x10)
+        self.assertTrue(all(note['duration'] >= 0x03 for note in song.playback))
 
     def test_playback_reduction_remainder_note_length(self):
         song = Song()
@@ -1206,3 +1209,4 @@ class TestRandomOcarinaSongs(unittest.TestCase):
         song.fix_song_duration(0x10)
         self.assertEqual(song.total_duration, 0x10)
         self.assertGreaterEqual(song.playback[-1]['duration'], 0x03)
+        self.assertTrue(all(note['duration'] >= 0x03 for note in song.playback))
