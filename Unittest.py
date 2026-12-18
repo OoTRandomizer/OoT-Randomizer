@@ -22,6 +22,7 @@ from ItemPool import remove_junk_items, remove_junk_ludicrous_items, ludicrous_i
 from LocationList import location_is_viewable
 from Main import main, resolve_settings, build_world_graphs
 from Messages import Message, read_messages, shuffle_messages
+from OcarinaSongs import Song
 from Settings import Settings, get_preset_files
 from SettingsList import logic_tricks, advanced_logic_tricks
 from Spoiler import Spoiler
@@ -1143,3 +1144,65 @@ class TestRandomStartingItems(unittest.TestCase):
         save = read_initial_save_table(rom)
         self.assertTrue(save.get(0x0ED5, 0) & 0x10, 'Mido should start with moved')
         self.assertEqual(rom.read_byte(rom.sym('FAST_FOREST')), 0)
+
+class TestRandomOcarinaSongs(unittest.TestCase):
+    # Song notes less than 0x03 duration can softlock
+    # depending on prior note lengths.
+    def test_random_song_generation(self):
+        # This isn't deterministic!
+        song = Song()
+        self.assertTrue(all(note['duration'] >= 0x03 for note in song.playback))
+
+    def test_playback_extension_min_note_length(self):
+        song = Song()
+        song.playback = [
+            {'note': 0x1, 'duration': 0x8, 'volume': 0x40},
+            {'note': 0x1, 'duration': 0x8, 'volume': 0x40},
+            {'note': 0x1, 'duration': 0x7F, 'volume': 0x40},
+        ]
+        song.format_playback_data()
+        # Will add only 0x01 to total length, requiring reduction
+        # of previous notes to maintain 0x03 note duration.
+        song.increase_duration_to(0x90)
+        self.assertEqual(song.total_duration, 0x90)
+        self.assertGreaterEqual(song.playback[-1]['duration'], 0x03)
+
+    def test_playback_extension_multiple_note_lengths(self):
+        song = Song()
+        song.playback = [
+            {'note': 0x1, 'duration': 0x8, 'volume': 0x40},
+            {'note': 0x1, 'duration': 0x8, 'volume': 0x40},
+            {'note': 0x1, 'duration': 0x8, 'volume': 0x40},
+        ]
+        song.format_playback_data()
+        # Will add a max 7F rest, then should reduce it to account
+        # for a minimum 0x04 remainder rest to get to the duration.
+        song.increase_duration_to(0x98)
+        self.assertEqual(song.total_duration, 0x98)
+        self.assertGreaterEqual(song.playback[-1]['duration'], 0x03)
+
+    def test_playback_reduction_min_note_length(self):
+        song = Song()
+        # Sizes chosen to force an error by attempting to reduce
+        # note 1 below 0x03 duration
+        song.playback = [
+            {'note': 0x1, 'duration': 0x3, 'volume': 0x40},
+            {'note': 0x1, 'duration': 0x8, 'volume': 0x40},
+            {'note': 0x1, 'duration': 0x8, 'volume': 0x40},
+        ]
+        song.format_playback_data()
+        self.assertRaises(ShuffleError, song.fix_song_duration, 0x10)
+
+    def test_playback_reduction_remainder_note_length(self):
+        song = Song()
+        # Sizes chosen to leave an 0x01 remainder when shortening
+        # the song, forcing 
+        song.playback = [
+            {'note': 0x1, 'duration': 0x8, 'volume': 0x40},
+            {'note': 0x1, 'duration': 0x8, 'volume': 0x40},
+            {'note': 0x1, 'duration': 0x8, 'volume': 0x40},
+        ]
+        song.format_playback_data()
+        song.fix_song_duration(0x10)
+        self.assertEqual(song.total_duration, 0x10)
+        self.assertGreaterEqual(song.playback[-1]['duration'], 0x03)

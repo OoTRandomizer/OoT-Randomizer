@@ -234,6 +234,9 @@ class Song:
         while duration_needed >= 0x7F:
             self.playback.append({'note': 0xFF, 'duration': 0x7F, 'volume': 0})
             duration_needed -= 0x7F
+        if duration_needed < 0x03:
+            self.playback[-1]['duration'] -= 0x03
+            duration_needed += 0x03
         self.playback.append({'note': 0xFF, 'duration': duration_needed, 'volume': 0})
         self.format_playback_data()
 
@@ -250,13 +253,16 @@ class Song:
         total_duration_to_cut = self.total_duration - duration
         duration_to_cut_for_each_note = total_duration_to_cut // len(self.playback) + 1
         for note_index, note in enumerate(self.playback):
-            if note['duration'] <= duration_to_cut_for_each_note:
+            # Maintain 0x03 minimum note duration
+            if note['duration'] <= duration_to_cut_for_each_note + 0x02:
                 raise ShuffleError('Could not fix song duration')
             note['duration'] -= duration_to_cut_for_each_note
+        # Need to run this now to update total_duration, even
+        # if the song is extended later and recalculates playback_data.
         self.format_playback_data()
-        duration_to_add_back_on_last = duration - self.total_duration
-        self.playback[-1]['duration'] += duration_to_add_back_on_last
-        self.format_playback_data()
+        # Duration to cut per-note is rounded up, so add any remainder
+        # back in to the song to maintain the desired length.
+        self.increase_duration_to(duration)
 
     def two_piece_playback(self, piece: list[int], extra_position: str = 'none', activation_transform: ActivationTransform = identity,
                            playback_transform: PlaybackTransform = identity) -> None:
