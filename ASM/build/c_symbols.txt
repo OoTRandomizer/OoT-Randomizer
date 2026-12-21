@@ -3,1039 +3,1039 @@ build/bundle.o:     file format elf32-bigmips
 
 SYMBOL TABLE:
 00000000 l    d  .text	00000000 .text
-0001fe80 l    d  .rodata	00000000 .rodata
-000234a0 l    d  .data	00000000 .data
-0004426c l    d  .reginfo	00000000 .reginfo
-0004426c l    d  .pdr	00000000 .pdr
-00044269 l    d  .gnu.attributes	00000000 .gnu.attributes
-00044269 l    d  .mdebug.abi32	00000000 .mdebug.abi32
+00024120 l    d  .rodata	00000000 .rodata
+00027840 l    d  .data	00000000 .data
+00048730 l    d  .reginfo	00000000 .reginfo
+00048748 l    d  .pdr	00000000 .pdr
+00048748 l    d  .gnu.attributes	00000000 .gnu.attributes
+00048748 l    d  .mdebug.abi32	00000000 .mdebug.abi32
 00000000 l    d  .comment	00000000 .comment
 00000000 l    df *ABS*	00000000 actor.c
 00000000 l    df *ABS*	00000000 agony.c
-000234a0 l     O .data	00000004 alpha_frame
-0001fe80 l     O .rodata	00000028 ALPHA_DATA
+00027840 l     O .data	00000004 alpha_frame
+00024120 l     O .rodata	00000028 ALPHA_DATA
 00000000 l    df *ABS*	00000000 blue_warp.c
-0001fea8 l       .rodata	00000000 $LC0
-0001feac l       .rodata	00000000 $LC1
+00024150 l       .rodata	00000000 $LC0
+00024154 l       .rodata	00000000 $LC1
 00000000 l    df *ABS*	00000000 bombchu_bowling.c
 00000000 l    df *ABS*	00000000 chests.c
 800ab900 l       *ABS*	00000000 write_matrix_stack_top
-0001fec4 l       .rodata	00000000 $LC0
-0001fec8 l       .rodata	00000000 $LC1
-0001fecc l       .rodata	00000000 $LC2
-0001fed0 l       .rodata	00000000 $LC3
-0001fed4 l       .rodata	00000000 $LC4
+00024180 l       .rodata	00000000 $LC0
+00024184 l       .rodata	00000000 $LC1
+00024188 l       .rodata	00000000 $LC2
+0002418c l       .rodata	00000000 $LC3
+00024190 l       .rodata	00000000 $LC4
 00000000 l    df *ABS*	00000000 debug.c
-00029958 l     O .data	0000000a debugNumberIsInUsage
-00029930 l     O .data	00000028 debugNumbers
-00029908 l     O .data	00000028 debugNumbersFloat
-000298fa l     O .data	00000001 show_warp_menu
-000298fc l     O .data	0000000c current_menu_indexes
-0001ffac l       .rodata	00000000 $LC1
-0001ffb8 l       .rodata	00000000 $LC2
-0001ffc0 l       .rodata	00000000 $LC3
-0001ffc8 l       .rodata	00000000 $LC4
-0001ffd0 l       .rodata	00000000 $LC5
-0001fed8 l       .rodata	00000000 $LC6
-0001fedc l       .rodata	00000000 $LC7
-0001fef4 l       .rodata	00000000 $LC9
-0001fef0 l       .rodata	00000000 $LC8
-0001ffd8 l       .rodata	00000000 $LC10
-0001ffe0 l       .rodata	00000000 $LC11
-0001ffb0 l       .rodata	00000000 $LC12
-0001fef8 l       .rodata	00000000 $LC13
-0001ffb4 l       .rodata	00000000 $LC14
+0002dd68 l     O .data	0000000a debugNumberIsInUsage
+0002dd40 l     O .data	00000028 debugNumbers
+0002dd18 l     O .data	00000028 debugNumbersFloat
+0002dd0a l     O .data	00000001 show_warp_menu
+0002dd0c l     O .data	0000000c current_menu_indexes
+00024270 l       .rodata	00000000 $LC1
+00024280 l       .rodata	00000000 $LC2
+00024288 l       .rodata	00000000 $LC3
+00024290 l       .rodata	00000000 $LC4
+00024298 l       .rodata	00000000 $LC5
+00024194 l       .rodata	00000000 $LC6
+00024198 l       .rodata	00000000 $LC7
+000241b0 l       .rodata	00000000 $LC9
+000241ac l       .rodata	00000000 $LC8
+000242a0 l       .rodata	00000000 $LC10
+000242a8 l       .rodata	00000000 $LC11
+00024274 l       .rodata	00000000 $LC12
+000241b4 l       .rodata	00000000 $LC13
+00024278 l       .rodata	00000000 $LC14
 00000000 l    df *ABS*	00000000 demo_effect.c
-0001ffe8 l       .rodata	00000000 $LC0
-0001ffec l       .rodata	00000000 $LC1
+000242b0 l       .rodata	00000000 $LC0
+000242b4 l       .rodata	00000000 $LC1
 00000000 l    df *ABS*	00000000 door_of_time.c
 00000000 l    df *ABS*	00000000 dpad.c
 00000000 l    df *ABS*	00000000 dungeon_info.c
-00029968 l     O .data	00000004 show_dungeon_info
-0001fff0 l       .rodata	00000000 $LC0
-0001fffc l       .rodata	00000000 $LC1
-00020004 l       .rodata	00000000 $LC2
-0002000c l       .rodata	00000000 $LC3
-00020018 l       .rodata	00000000 $LC5
-00020014 l       .rodata	00000000 $LC4
+0002dd84 l     O .data	00000004 show_dungeon_info
+000242b8 l       .rodata	00000000 $LC0
+000242c4 l       .rodata	00000000 $LC1
+000242cc l       .rodata	00000000 $LC2
+000242d4 l       .rodata	00000000 $LC3
+000242e0 l       .rodata	00000000 $LC5
+000242dc l       .rodata	00000000 $LC4
 00000000 l    df *ABS*	00000000 en_box.c
 00000000 l    df *ABS*	00000000 en_item00.c
-00020020 l       .rodata	00000000 $LC0
-00020028 l       .rodata	00000000 $LC1
-00020030 l       .rodata	00000000 $LC2
-00020034 l       .rodata	00000000 $LC3
-00020038 l       .rodata	00000000 $LC4
-0002003c l       .rodata	00000000 $LC5
-00020040 l       .rodata	00000000 $LC6
-00020044 l       .rodata	00000000 $LC7
-00020048 l       .rodata	00000000 $LC8
-0002004c l       .rodata	00000000 $LC9
+000242e8 l       .rodata	00000000 $LC0
+000242f0 l       .rodata	00000000 $LC1
+000242f8 l       .rodata	00000000 $LC2
+000242fc l       .rodata	00000000 $LC3
+00024300 l       .rodata	00000000 $LC4
+00024304 l       .rodata	00000000 $LC5
+00024308 l       .rodata	00000000 $LC6
+0002430c l       .rodata	00000000 $LC7
+00024310 l       .rodata	00000000 $LC8
+00024314 l       .rodata	00000000 $LC9
 00000000 l    df *ABS*	00000000 en_okarina_tag.c
 00000000 l    df *ABS*	00000000 en_wonderitem.c
-00025594 l     O .data	00000004 sEffectPrimColorBlue
-0002558c l     O .data	00000004 sEffectPrimColorCyan
-00025588 l     O .data	00000004 sEffectEnvColor
-00025570 l     O .data	0000000c sEffectAccel
-0002557c l     O .data	0000000c sEffectVelocity
-00020050 l     O .rodata	00000018 dropTable.0
-00025590 l     O .data	00000004 sEffectPrimColorYellow
-00025598 l     O .data	00000004 sEffectPrimColorRed
+00029954 l     O .data	00000004 sEffectPrimColorBlue
+0002994c l     O .data	00000004 sEffectPrimColorCyan
+00029948 l     O .data	00000004 sEffectEnvColor
+00029930 l     O .data	0000000c sEffectAccel
+0002993c l     O .data	0000000c sEffectVelocity
+00024320 l     O .rodata	00000018 dropTable.0
+00029958 l     O .data	00000004 sEffectPrimColorRed
+00029950 l     O .data	00000004 sEffectPrimColorYellow
 00000000 l    df *ABS*	00000000 extern_ctxt.c
-000200ac l       .rodata	00000000 $LC0
-000200b0 l       .rodata	00000000 $LC1
+00024390 l       .rodata	00000000 $LC0
+00024394 l       .rodata	00000000 $LC1
 00000000 l    df *ABS*	00000000 file_icons.c
-0000afc8 l     F .text	00000024 color_product
-0000afec l     F .text	0000008c make_digits
-0000b078 l     F .text	00000058 draw_square_sprite
-000255d8 l     O .data	00000100 fixed_tile_positions
-000255b8 l     O .data	0000001e counter_positions
-00029970 l     O .data	00000030 draw_data
-000200b8 l     O .rodata	00000010 MASK_LOOKUP
-000299a0 l     O .data	00000004 hasTriforceGoalBeenReached
-00020120 l     O .rodata	00000015 variable_tile_positions
-000200e4 l     O .rodata	0000003c song_note_data
-000200c8 l     O .rodata	00000019 button_note_data
-0002996c l     O .data	00000001 frame_counter.0
-000200b4 l       .rodata	00000000 $LC0
+0000b9d0 l     F .text	00000048 color_product
+0000ba18 l     F .text	000000b4 make_digits
+0000bacc l     F .text	00000098 draw_square_sprite
+000299a0 l     O .data	00000100 fixed_tile_positions
+00029980 l     O .data	0000001e counter_positions
+0002dd94 l     O .data	00000030 draw_data
+000243a0 l     O .rodata	00000010 MASK_LOOKUP
+0002ddc4 l     O .data	00000004 hasTriforceGoalBeenReached
+00024408 l     O .rodata	00000015 variable_tile_positions
+000243cc l     O .rodata	0000003c song_note_data
+000243b0 l     O .rodata	00000019 button_note_data
+0002dd90 l     O .data	00000001 frame_counter.0
+00024398 l       .rodata	00000000 $LC0
 00000000 l    df *ABS*	00000000 file_message.c
-0000c484 l     F .text	0000005c print_msg
-00020144 l       .rodata	00000000 $LC0
-00020150 l       .rodata	00000000 $LC1
-00020158 l       .rodata	00000000 $LC2
-0002015c l       .rodata	00000000 $LC3
-00020170 l       .rodata	00000000 $LC4
-00020184 l       .rodata	00000000 $LC5
+0000cfd0 l     F .text	00000084 print_msg
+00024430 l       .rodata	00000000 $LC0
+0002443c l       .rodata	00000000 $LC1
+00024444 l       .rodata	00000000 $LC2
+00024448 l       .rodata	00000000 $LC3
+0002445c l       .rodata	00000000 $LC4
+00024470 l       .rodata	00000000 $LC5
 00000000 l    df *ABS*	00000000 file_select.c
-000201b8 l       .rodata	00000000 $LC1
-00020190 l       .rodata	00000000 $LC2
-000201a0 l       .rodata	00000000 $LC3
+000244b0 l       .rodata	00000000 $LC1
+0002447c l       .rodata	00000000 $LC2
+0002448c l       .rodata	00000000 $LC3
 00000000 l    df *ABS*	00000000 ganon.c
 00000000 l    df *ABS*	00000000 get_items.c
-000201c4 l       .rodata	00000000 $LC0
-000201c8 l       .rodata	00000000 $LC1
-000201cc l       .rodata	00000000 $LC2
-000201d0 l       .rodata	00000000 $LC3
-000201d4 l       .rodata	00000000 $LC4
+000244d0 l       .rodata	00000000 $LC0
+000244d4 l       .rodata	00000000 $LC1
+000244d8 l       .rodata	00000000 $LC2
+000244dc l       .rodata	00000000 $LC3
+000244e0 l       .rodata	00000000 $LC4
 00000000 l    df *ABS*	00000000 gfx.c
-000201d8 l       .rodata	00000000 $LC0
-00020204 l       .rodata	00000000 $LC1
+000244e4 l       .rodata	00000000 $LC0
+00024510 l       .rodata	00000000 $LC1
 00000000 l    df *ABS*	00000000 hud_colors.c
 00000000 l    df *ABS*	00000000 icetrap.c
 00000000 l    df *ABS*	00000000 inputviewer.c
-00020250 l       .rodata	00000000 $LC1
+00024570 l       .rodata	00000000 $LC1
 00000000 l    df *ABS*	00000000 item_draw_functions.c
-00020298 l     O .rodata	00000030 kInitListMedallion
-00020258 l     O .rodata	00000040 kMatrixRot.0
-000202c8 l       .rodata	00000000 $LC0
-000202cc l       .rodata	00000000 $LC1
-000202d0 l       .rodata	00000000 $LC2
-000202d4 l       .rodata	00000000 $LC3
-000202d8 l       .rodata	00000000 $LC4
-000202dc l       .rodata	00000000 $LC5
-000202e0 l       .rodata	00000000 $LC6
-000202e4 l       .rodata	00000000 $LC7
-000202e8 l       .rodata	00000000 $LC8
-00020310 l       .rodata	00000000 $LC9
-000202ec l       .rodata	00000000 $LC10
-000202f0 l       .rodata	00000000 $LC11
-000202f4 l       .rodata	00000000 $LC12
-000202f8 l       .rodata	00000000 $LC13
-000202fc l       .rodata	00000000 $LC14
-00020300 l       .rodata	00000000 $LC15
-00020304 l       .rodata	00000000 $LC16
-00020308 l       .rodata	00000000 $LC17
-0002030c l       .rodata	00000000 $LC18
+000245c0 l     O .rodata	00000030 kInitListMedallion
+00024580 l     O .rodata	00000040 kMatrixRot.0
+000245f0 l       .rodata	00000000 $LC0
+000245f4 l       .rodata	00000000 $LC1
+000245f8 l       .rodata	00000000 $LC2
+000245fc l       .rodata	00000000 $LC3
+00024600 l       .rodata	00000000 $LC4
+00024604 l       .rodata	00000000 $LC5
+00024608 l       .rodata	00000000 $LC6
+0002460c l       .rodata	00000000 $LC7
+00024610 l       .rodata	00000000 $LC8
+00024638 l       .rodata	00000000 $LC9
+00024614 l       .rodata	00000000 $LC10
+00024618 l       .rodata	00000000 $LC11
+0002461c l       .rodata	00000000 $LC12
+00024620 l       .rodata	00000000 $LC13
+00024624 l       .rodata	00000000 $LC14
+00024628 l       .rodata	00000000 $LC15
+0002462c l       .rodata	00000000 $LC16
+00024630 l       .rodata	00000000 $LC17
+00024634 l       .rodata	00000000 $LC18
 00000000 l    df *ABS*	00000000 item_draw_table.c
 00000000 l    df *ABS*	00000000 item_effects.c
-0002032c l       .rodata	00000000 $LC0
+00024660 l       .rodata	00000000 $LC0
 00000000 l    df *ABS*	00000000 item_table.c
 00000000 l    df *ABS*	00000000 item_upgrades.c
 00000000 l    df *ABS*	00000000 kaleido_item.c
 00000000 l    df *ABS*	00000000 main.c
 00000000 l    df *ABS*	00000000 menu.c
 00000000 l    df *ABS*	00000000 message.c
-00020330 l       .rodata	00000000 $LC0
+00024664 l       .rodata	00000000 $LC0
 00000000 l    df *ABS*	00000000 misc_colors.c
-00044114 l     O .data	00000004 frames
-00020340 l       .rodata	00000000 $LC0
-00020344 l       .rodata	00000000 $LC1
-00020348 l       .rodata	00000000 $LC2
-0002034c l       .rodata	00000000 $LC3
-00020350 l       .rodata	00000000 $LC4
-00020354 l       .rodata	00000000 $LC5
+00048570 l     O .data	00000004 frames
+00024674 l       .rodata	00000000 $LC0
+00024678 l       .rodata	00000000 $LC1
+0002467c l       .rodata	00000000 $LC2
+00024680 l       .rodata	00000000 $LC3
+00024684 l       .rodata	00000000 $LC4
+00024688 l       .rodata	00000000 $LC5
 00000000 l    df *ABS*	00000000 model_text.c
-000203bc l       .rodata	00000000 $LC2
+00024700 l       .rodata	00000000 $LC2
 00000000 l    df *ABS*	00000000 models.c
-000203fc l       .rodata	00000000 $LC1
-000203f8 l       .rodata	00000000 $LC0
-00020400 l       .rodata	00000000 $LC2
-00020404 l       .rodata	00000000 $LC3
-00020408 l       .rodata	00000000 $LC4
-0002040c l       .rodata	00000000 $LC5
-00020410 l       .rodata	00000000 $LC6
+00024754 l       .rodata	00000000 $LC5
+00024750 l       .rodata	00000000 $LC4
+00024758 l       .rodata	00000000 $LC6
+0002475c l       .rodata	00000000 $LC7
+00024760 l       .rodata	00000000 $LC8
+00024764 l       .rodata	00000000 $LC9
+00024768 l       .rodata	00000000 $LC10
 00000000 l    df *ABS*	00000000 music.c
-000441f1 l     O .data	00000001 isSlowedDown
-000441f2 l     O .data	00000002 previousSeqIndexChange
-000441f0 l     O .data	00000001 isSpeedup
-000441e4 l     O .data	00000002 previousSeqIndexName
-000441e8 l     O .data	00000004 display_song_name_flag
-000441ec l     O .data	00000004 frames
-00020414 l       .rodata	00000000 $LC0
-00020418 l       .rodata	00000000 $LC1
-0002041c l       .rodata	00000000 $LC2
+0004866d l     O .data	00000001 isSlowedDown
+0004866e l     O .data	00000002 previousSeqIndexChange
+0004866c l     O .data	00000001 isSpeedup
+00048660 l     O .data	00000002 previousSeqIndexName
+00048664 l     O .data	00000004 display_song_name_flag
+00048668 l     O .data	00000004 frames
+0002476c l       .rodata	00000000 $LC0
+00024770 l       .rodata	00000000 $LC1
+00024774 l       .rodata	00000000 $LC2
 00000000 l    df *ABS*	00000000 obj_comb.c
-00020420 l       .rodata	00000000 $LC0
-00020424 l       .rodata	00000000 $LC1
+00024778 l       .rodata	00000000 $LC0
+0002477c l       .rodata	00000000 $LC1
 00000000 l    df *ABS*	00000000 obj_kibako.c
 00000000 l    df *ABS*	00000000 obj_kibako2.c
 00000000 l    df *ABS*	00000000 obj_mure3.c
 00000000 l    df *ABS*	00000000 object.c
 00000000 l    df *ABS*	00000000 objects.c
-000204bc l       .rodata	00000000 $LC1
-000204b8 l       .rodata	00000000 $LC0
+00024824 l       .rodata	00000000 $LC1
+00024820 l       .rodata	00000000 $LC0
 00000000 l    df *ABS*	00000000 ocarina_buttons.c
 00000000 l    df *ABS*	00000000 ovl_bg_haka_tubo.c
 00000000 l    df *ABS*	00000000 ovl_bg_spot18_basket.c
 00000000 l    df *ABS*	00000000 pots.c
 00000000 l    df *ABS*	00000000 rainbow.c
-00020508 l     O .rodata	00000015 cycle_colors
-00020520 l       .rodata	00000000 $LC0
-00020528 l       .rodata	00000000 $LC1
-0002052c l       .rodata	00000000 $LC2
+00024880 l     O .rodata	00000015 cycle_colors
+000248a0 l       .rodata	00000000 $LC0
+000248a8 l       .rodata	00000000 $LC1
+000248ac l       .rodata	00000000 $LC2
 00000000 l    df *ABS*	00000000 refill.c
 00000000 l    df *ABS*	00000000 rng.c
-00020530 l       .rodata	00000000 $LC0
-00020534 l       .rodata	00000000 $LC1
+000248b0 l       .rodata	00000000 $LC0
+000248b4 l       .rodata	00000000 $LC1
 00000000 l    df *ABS*	00000000 sage_gifts.c
 00000000 l    df *ABS*	00000000 save.c
 00000000 l    df *ABS*	00000000 scarecrow.c
 00000000 l    df *ABS*	00000000 scene.c
 00000000 l    df *ABS*	00000000 text.c
-00020550 l       .rodata	00000000 $LC0
+000248e0 l       .rodata	00000000 $LC0
 00000000 l    df *ABS*	00000000 textures.c
 00000000 l    df *ABS*	00000000 trade_quests.c
-00020560 l     O .rodata	00000008 sMaskPaymentPrice
+00024900 l     O .rodata	00000008 sMaskPaymentPrice
 00000000 l    df *ABS*	00000000 triforce.c
-0004425c l     O .data	00000004 render_triforce_flag
-00044260 l     O .data	00000004 frames
+00048700 l     O .data	00000004 render_triforce_flag
+00048704 l     O .data	00000004 frames
 00000000 l    df *ABS*	00000000 twinrova.c
 00000000 l    df *ABS*	00000000 uninvertYaxis.c
 00000000 l    df *ABS*	00000000 util.c
 00000000 l    df *ABS*	00000000 weather.c
-0004410b g     O .data	00000001 hylian_shield_message
-000126a8 g     F .text	00000114 draw_gi_deku_nut
-00029618 g     O .data	00000004 RNG_SEED_INT
-0001abf0 g     F .text	00000058 scale_factor
-0000f898 g     F .text	00000344 sprite_texture
-0001ec38 g     F .text	0000003c SaveFile_SetMaskAsPaid
-00015ff0 g     F .text	0000001c give_defense
+00048563 g     O .data	00000001 hylian_shield_message
+000142e0 g     F .text	00000140 draw_gi_deku_nut
+0002da00 g     O .data	00000004 RNG_SEED_INT
+0001deec g     F .text	0000007c scale_factor
+00010b78 g     F .text	00000370 sprite_texture
+00022bc8 g     F .text	00000058 SaveFile_SetMaskAsPaid
+0001841c g     F .text	0000003c give_defense
 00000000         *UND*	00000000 CFG_DUNGEON_REWARD_WORLDS
-00016b0c g     F .text	0000002c call_effect_function
-0001c9f0 g     F .text	00000108 BgSpot18Basket_BombDropHook
+000193c8 g     F .text	00000050 call_effect_function
+00020250 g     F .text	00000138 BgSpot18Basket_BombDropHook
 800f8ff8 g       *ABS*	00000000 gObjectTable
-0000b0d0 g     F .text	00000544 read_file_data
-00000470 g     F .text	00000100 spawn_override_silver_rupee
-0000a84c g     F .text	000000a4 EnWonderItem_Multitag_DrawHack
+0000bb64 g     F .text	00000578 read_file_data
+000005a4 g     F .text	00000138 spawn_override_silver_rupee
+0000b158 g     F .text	000000e8 EnWonderItem_Multitag_DrawHack
 00000000         *UND*	00000000 PLAYER_ID
-000160ec g     F .text	00000114 open_gate_and_mask_shop
-000160d0 g     F .text	0000001c clear_excess_hearts
-0001c73c g     F .text	00000074 object_index_or_spawn
-00010764 g     F .text	00000088 give_ice_trap
+0001862c g     F .text	00000138 open_gate_and_mask_shop
+000185f0 g     F .text	0000003c clear_excess_hearts
+0001fed0 g     F .text	00000098 object_index_or_spawn
+00011be4 g     F .text	000000cc give_ice_trap
 00000000         *UND*	00000000 SHUFFLE_OCARINA_BUTTONS
 80020694 g       *ABS*	00000000 Flags_GetTempClear
 00000000         *UND*	00000000 DemoEffect_DrawJewel
-0001d7e8 g     F .text	0000021c Sram_WriteSave
-0001d7b8 g     F .text	00000030 SsSram_ReadWrite_Safe
-000199bc g     F .text	0000026c update_bombchu_trail_colors
-00001780 g     F .text	00000038 draw_debug_float
-0001e948 g     F .text	00000038 GetTradeSlot
-00024a8c g     O .data	0000016c fire_rooms
-00018624 g     F .text	000000f4 Message_AddInteger
+00021338 g     F .text	00000244 Sram_WriteSave
+000212d0 g     F .text	00000068 SsSram_ReadWrite_Safe
+0001ca20 g     F .text	000002a8 update_bombchu_trail_colors
+00001d6c g     F .text	0000005c draw_debug_float
+0002278c g     F .text	00000050 GetTradeSlot
+00028e38 g     O .data	0000016c fire_rooms
+0001b330 g     F .text	00000120 Message_AddInteger
 00000000         *UND*	00000000 EXTENDED_INITIAL_SAVE_DATA
-0000d474 g     F .text	0000008c item_overrides_init
+0000e13c g     F .text	000000b4 item_overrides_init
 00000000         *UND*	00000000 MW_SEND_OWN_ITEMS
-0001c570 g     F .text	000001cc Object_LoadExtra
+0001fce0 g     F .text	000001e8 Object_LoadExtra
 00000000         *UND*	00000000 en_item00_update
-0001cf90 g     F .text	0000001c draw_pot_hack
-00016e78 g     F .text	00000074 scale_upgrade
-000340e0 g     O .data	00000001 randoGfxPoolIndex
-0001fac4 g     F .text	00000014 clear_twinrova_vars
-000151c4 g     F .text	00000204 draw_gi_flame
+000208a0 g     F .text	00000034 draw_pot_hack
+00019860 g     F .text	0000009c scale_upgrade
+00038520 g     O .data	00000001 randoGfxPoolIndex
+00023c80 g     F .text	00000030 clear_twinrova_vars
+000172e0 g     F .text	00000230 draw_gi_flame
 00000000         *UND*	00000000 CHEST_HEART_TEXTURE
-00025890 g     O .data	00000004 a_note_glow_max
-0001e840 g     F .text	00000030 draw_int
+00029c58 g     O .data	00000004 a_note_glow_max
+000225c4 g     F .text	00000054 draw_int
 8002071c g       *ABS*	00000000 Flags_SetCollectible
 00000000         *UND*	00000000 WEB_ID_STRING_TXT
-0001ef10 g     F .text	0000003c TurnInTradeItem
+00022f1c g     F .text	00000060 TurnInTradeItem
 80020624 g       *ABS*	00000000 Flags_SetTreasure
-0001e3f4 g     F .text	000000c0 save_scarecrow_song
-00014ed8 g     F .text	000002ec draw_gi_stones
+00022050 g     F .text	000000f4 save_scarecrow_song
+00016fac g     F .text	00000334 draw_gi_stones
 00000000         *UND*	00000000 CFG_INPUT_VIEWER
-00000d74 g     F .text	00000008 DoorWarp1_ZoraSapphire_Overwrite
-000062a0 g     F .text	00000070 d_right_dungeon_idx
-000298dc g     O .data	00000004 CHEST_TEXTURE_MATCH_CONTENTS
-0001173c g     F .text	0000009c draw_gi_various_opa0
+000010f0 g     F .text	0000001c DoorWarp1_ZoraSapphire_Overwrite
+00006ad0 g     F .text	00000090 d_right_dungeon_idx
+0002dce8 g     O .data	00000004 CHEST_TEXTURE_MATCH_CONTENTS
+00013114 g     F .text	000000c0 draw_gi_various_opa0
 00000000         *UND*	00000000 CFG_DPAD_ON_THE_LEFT
 00000000         *UND*	00000000 CFG_HEART_COLOR
-00029660 g     O .data	00000080 gBitFlags
+0002da54 g     O .data	00000080 gBitFlags
 80020658 g       *ABS*	00000000 Flags_SetClear
-00016444 g     F .text	00000080 handle_kokiri_sword
-0000a7dc g     F .text	00000070 EnWonderitem_AfterInitHack
-0002024a g     O .rodata	00000002 left_alignment
+00018a48 g     F .text	000000b8 handle_kokiri_sword
+0000b0c0 g     F .text	00000098 EnWonderitem_AfterInitHack
+00024566 g     O .rodata	00000002 left_alignment
 00000000         *UND*	00000000 CFG_CHILD_TRADE_SHUFFLE
-00012074 g     F .text	0000012c draw_gi_magic_arrows
-00000018 g     F .text	00000008 Actor_GetAdditionalData
+00013bb8 g     F .text	0000015c draw_gi_magic_arrows
+00000038 g     F .text	00000024 Actor_GetAdditionalData
 00000000         *UND*	00000000 CFG_DUNGEON_BOSS_INFO
-0001ef4c g     F .text	0000001c IsClaimCheckTraded
+00022f7c g     F .text	00000034 IsClaimCheckTraded
 00000000         *UND*	00000000 EnItem00_Draw
-0001bbf0 g     F .text	00000160 display_song_name_on_file_select
+0001f1e8 g     F .text	000001b0 display_song_name_on_file_select
 00000000         *UND*	00000000 CFG_RAINBOW_NAVI_ENEMY_INNER_ENABLED
-000106ec g     F .text	0000004c rupee_hud_color
+00011b10 g     F .text	0000006c rupee_hud_color
 00000000         *UND*	00000000 CFG_SONG_NAMES
-0000d374 g     F .text	000000d4 Collectible_WaitForMessageBox
+0000e000 g     F .text	000000f0 Collectible_WaitForMessageBox
 00000000         *UND*	00000000 CFG_RAINBOW_NAVI_IDLE_OUTER_ENABLED
-00011ba4 g     F .text	0000009c draw_gi_various_xlu0
-00016b40 g     F .text	0000007c hookshot_upgrade
-00019774 g     F .text	000000a4 update_sword_trail_colors
+00013630 g     F .text	000000c0 draw_gi_various_xlu0
+00019448 g     F .text	000000a0 hookshot_upgrade
+0001c770 g     F .text	000000c4 update_sword_trail_colors
 00000000         *UND*	00000000 FAST_FOREST
-0001ea6c g     F .text	00000038 SaveFile_TradeItemIsOwned
-0000d74c g     F .text	0000005c lookup_override
-0001e888 g     F .text	00000054 init_textures
-00016a1c g     F .text	00000024 resolve_text_progressive_slingshot
-000203b4 g     O .rodata	00000004 text_height
-00020fd0 g       .rodata	00000000 DPAD_RESOURCE_END
+0002296c g     F .text	00000050 SaveFile_TradeItemIsOwned
+0000e4cc g     F .text	00000080 lookup_override
+00022654 g     F .text	00000070 init_textures
+00019260 g     F .text	0000003c resolve_text_progressive_slingshot
+000246ec g     O .rodata	00000004 text_height
+00025370 g       .rodata	00000000 DPAD_RESOURCE_END
 00000000         *UND*	00000000 CFG_CORRECT_MODEL_COLORS
-00016f60 g     F .text	00000074 stick_upgrade
-0001ffa9 g     O .rodata	00000001 debug_text_width
-0001e578 g     F .text	00000048 print_char
-00029460 g     O .data	000000fc adultSkeleton
-00025254 g     O .data	00000018 medals
-0002024f g     O .rodata	00000001 input_icon_width
+00019998 g     F .text	0000009c stick_upgrade
+0002426d g     O .rodata	00000001 debug_text_width
+00022260 g     F .text	00000070 print_char
+0002d83c g     O .data	000000fc adultSkeleton
+0002960c g     O .data	00000018 medals
+0002456b g     O .rodata	00000001 input_icon_width
 00000000         *UND*	00000000 INCOMING_PLAYER
-000258c8 g     O .data	00000004 beating_no_dd
-0000c884 g     F .text	0000004c reset_buffer
-00025878 g     O .data	00000004 c_note_font_glow_max
+00029c90 g     O .data	00000004 beating_no_dd
+0000d478 g     F .text	00000064 reset_buffer
+00029c40 g     O .data	00000004 c_note_font_glow_max
 00000000         *UND*	00000000 TRIFORCE_PIECES_REQUIRED
-0000ad38 g     F .text	00000290 process_extern_ctxt
+0000b730 g     F .text	000002a0 process_extern_ctxt
 00000800 g       *ABS*	00000000 DPAD_RESOURCE_SIZE
-00026fdc g     O .data	00000108 silver_rupee_vars
-00001d24 g     F .text	000021c4 draw_debug_menu
-0000a524 g     F .text	00000088 EnItem00_ProximityCheck_Hack
-0000eccc g     F .text	0000008c drop_bombs_or_chus
-00013010 g     F .text	0000018c draw_gi_gs_token
-00013dec g     F .text	000002d4 draw_gi_boss_keys
+0002b3b0 g     O .data	00000108 silver_rupee_vars
+00002464 g     F .text	000021dc draw_debug_menu
+0000ad4c g     F .text	00000094 EnItem00_ProximityCheck_Hack
+0000fe58 g     F .text	0000009c drop_bombs_or_chus
+00014d8c g     F .text	000001b4 draw_gi_gs_token
+00015cc4 g     F .text	00000328 draw_gi_boss_keys
 80020588 g       *ABS*	00000000 Flags_SetUnknown
-0000a3bc g     F .text	0000003c EnBox_GetNewGetItemId
-00024e9c g     O .data	00000138 deku_rooms
-0001a534 g     F .text	00000078 FindSize
-00020554 g     O .rodata	00000004 NUM_FONT_CHARS
-0002b72c g     O .data	00000004 active_override_is_outgoing
-00016028 g     F .text	00000024 give_double_magic
-000258bc g     O .data	00000004 normal_dd
-00010f94 g     F .text	000000a4 draw_r
-0004410e g     O .data	00000001 kokiri_sword_message
-00010350 g     F .text	0000039c update_hud_colors
-00011c40 g     F .text	000000c0 draw_gi_various_xlu01
+0000ab50 g     F .text	00000060 EnBox_GetNewGetItemId
+00029248 g     O .data	00000138 deku_rooms
+0001d680 g     F .text	0000009c FindSize
+000248f0 g     O .rodata	00000004 NUM_FONT_CHARS
+0002fb6c g     O .data	00000004 active_override_is_outgoing
+00018494 g     F .text	00000044 give_double_magic
+00029c84 g     O .data	00000004 normal_dd
+0001272c g     F .text	000000e8 draw_r
+00048566 g     O .data	00000001 kokiri_sword_message
+00011760 g     F .text	000003b0 update_hud_colors
+000136f0 g     F .text	000000e8 draw_gi_various_xlu01
 00000000         *UND*	00000000 CFG_DUNGEON_REWARDS
-0001f584 g     F .text	00000040 CanBuy_RightSideMask
-00025244 g     O .data	00000003 debug_text_color
-0004411a g     O .data	00000001 adult_safe
-00017274 g     F .text	0000008c letter_to_bottle
-00020248 g     O .rodata	00000002 top_alignment
+000236c0 g     F .text	00000054 CanBuy_RightSideMask
+000295f0 g     O .data	00000003 debug_text_color
+00048582 g     O .data	00000001 adult_safe
+00019d9c g     F .text	000000fc letter_to_bottle
+00024564 g     O .rodata	00000002 top_alignment
 00000000         *UND*	00000000 CFG_B_BUTTON_COLOR
 8007e868 g       *ABS*	00000000 z64_Gfx_SetupDL_42Opa
-0002b70e g     O .data	00000001 satisfied_pending_frames
-000196fc g     F .text	0000003c equip_goron_tunic_message
-0000d7a8 g     F .text	0000006c resolve_alternative_override
+0002fb4e g     O .data	00000001 satisfied_pending_frames
+0001c6c0 g     F .text	00000058 equip_goron_tunic_message
+0000e54c g     F .text	000000a4 resolve_alternative_override
 00000000         *UND*	00000000 CFG_CUSTOM_MESSAGE_1
-00014668 g     F .text	000002d8 draw_gi_chubag
+0001663c g     F .text	00000330 draw_gi_chubag
 800f8ccc g       *ABS*	00000000 gUpgradeCapacities
-0001e8fc g     F .text	0000004c GetTradeItemByAP
+00022718 g     F .text	00000074 GetTradeItemByAP
 00000000         *UND*	00000000 SOA_UNLOCKS_CHEST_TEXTURE
-0001b094 g     F .text	0000005c ocarina_of_time_draw
-0000d32c g     F .text	00000048 check_ganon_entry
-00025808 g     O .data	00000010 items_sprite
-00000dc0 g     F .text	00000008 DoorWarp1_ShadowMedallion_Overwrite
+0001e580 g     F .text	00000090 ocarina_of_time_draw
+0000df90 g     F .text	00000068 check_ganon_entry
+00029bd0 g     O .data	00000010 items_sprite
+000011bc g     F .text	0000001c DoorWarp1_ShadowMedallion_Overwrite
 80050b00 g       *ABS*	00000000 Collider_UpdateCylinder
 00000000         *UND*	00000000 CFG_DUNGEON_REWARD_AREAS
-0001af64 g     F .text	00000078 collectible_draw_other
-000125a0 g     F .text	00000108 draw_gi_goron_swords
-00004c84 g     F .text	000014f4 draw_dpad_and_menu_utilities
-00013c10 g     F .text	000001dc draw_gi_shrink_keys
+0001e3b0 g     F .text	000000b0 collectible_draw_other
+000141ac g     F .text	00000134 draw_gi_goron_swords
+00005474 g     F .text	00001504 draw_dpad_and_menu_utilities
+00015abc g     F .text	00000208 draw_gi_shrink_keys
 00000000         *UND*	00000000 CFG_DISPLAY_DPAD
-00018420 g     F .text	0000002c before_skybox_init
-0000a3b0 g     F .text	0000000c dungeon_info_is_drawn
-00016680 g     F .text	00000060 effect_progressive_slingshot
-0001caf8 g     F .text	00000104 BgSpot18Basket_RupeeDropHook
-0000efbc g     F .text	000000ac dispatch_item
-00025724 g     O .data	00000002 loaded_room_bit_offset
-00000bdc g     F .text	00000170 DoorWarp1_PlayerInRange_Overwrite
+0001b098 g     F .text	00000058 before_skybox_init
+0000ab24 g     F .text	00000024 dungeon_info_is_drawn
+00018d7c g     F .text	00000094 effect_progressive_slingshot
+00020388 g     F .text	00000134 BgSpot18Basket_RupeeDropHook
+0001016c g     F .text	000000d4 dispatch_item
+00029af0 g     O .data	00000002 loaded_room_bit_offset
+00000edc g     F .text	00000194 DoorWarp1_PlayerInRange_Overwrite
 00000000         *UND*	00000000 PASSWORD
-0004411c g     O .data	00000002 illegal_model
-0002b718 g     O .data	00000004 active_item_graphic_id
-000257d8 g     O .data	00000010 dpad_sprite
+00048584 g     O .data	00000002 illegal_model
+0002fb58 g     O .data	00000004 active_item_graphic_id
+00029ba0 g     O .data	00000010 dpad_sprite
 80ae3ea8 g       *ABS*	00000000 OVL_EnMd_Idle
-000258b8 g     O .data	00000004 a_button
+00029c80 g     O .data	00000004 a_button
 00000000         *UND*	00000000 CFG_SHOW_SETTING_INFO
-0002571c g     O .data	00000008 hash_sprites
+00029ae4 g     O .data	00000008 hash_sprites
 00000000         *UND*	00000000 POTCRATE_GILDED_TEXTURE
-0000d910 g     F .text	00000134 activate_override
+0000e760 g     F .text	00000164 activate_override
 8002049c g       *ABS*	00000000 Flags_GetSwitch
-00000d58 g     F .text	0000000c DoorWarp1_IsShadowRewardObtained
-00018328 g     F .text	0000005c before_game_state_update
+00001094 g     F .text	00000024 DoorWarp1_IsShadowRewardObtained
+0001af74 g     F .text	0000006c before_game_state_update
 800dc838 g       *ABS*	00000000 Message_OpenText
-0001bd50 g     F .text	000000ec obj_comb_drop_collectible
-00003ee8 g     F .text	000003a0 draw_debug_numbers
-00011a18 g     F .text	0000018c draw_gi_silver_rupee_pouch
-0001f5c4 g     F .text	00000028 set_triforce_render
-0001c0d8 g     F .text	000000d4 ObjKibako_SpawnCollectible_Hack
-000195b8 g     F .text	00000038 equip_kokiri_sword_message
-0000c8d0 g     F .text	00000800 manage_password
-000258ac g     O .data	00000004 a_note_r
+0001f3a0 g     F .text	0000010c obj_comb_drop_collectible
+00004640 g     F .text	000003ac draw_debug_numbers
+00013474 g     F .text	000001bc draw_gi_silver_rupee_pouch
+00023720 g     F .text	0000004c set_triforce_render
+0001f788 g     F .text	00000100 ObjKibako_SpawnCollectible_Hack
+0001c4ec g     F .text	00000054 equip_kokiri_sword_message
+0000d4dc g     F .text	00000828 manage_password
+00029c74 g     O .data	00000004 a_note_r
 800af564 g       *ABS*	00000000 Fault_AddHungupAndCrashImpl
-00019124 g     F .text	000000e0 manage_hylian_shield_message
-00016790 g     F .text	0000008c resolve_text_silver_rupee_pouches
+0001bfa0 g     F .text	00000104 manage_hylian_shield_message
+00018ee0 g     F .text	000000b8 resolve_text_silver_rupee_pouches
 00000000         *UND*	00000000 CFG_C_NOTE_COLOR
 00000000         *UND*	00000000 OUTGOING_PLAYER
 00000000         *UND*	00000000 CHEST_SILVER_TEXTURE
-0002b644 g     O .data	000000ca xflag_scene_table
-00010040 g     F .text	000000cc close_rando_display_buffer
-0000abd8 g     F .text	000000c4 EnWonderItem_Kill_Hack
-0001fc50 g     F .text	0000022c override_weather_state
-00029264 g     O .data	00000100 FILENAME_ENCODING
-0000dcec g     F .text	0000004c push_delayed_item
-00016d50 g     F .text	0000008c slingshot_upgrade
-0001e02c g     F .text	000001d0 Sram_CopySave
-000168a4 g     F .text	00000034 resolve_text_small_keys_cmg
-00025241 g     O .data	00000001 float_precision
-000258cc g     O .data	00001710 item_draw_table
-0001d3e0 g     F .text	00000028 health_and_magic_refill
+0002fa84 g     O .data	000000ca xflag_scene_table
+000113e4 g     F .text	00000100 close_rando_display_buffer
+0000b590 g     F .text	000000d8 EnWonderItem_Kill_Hack
+00023ed0 g     F .text	00000250 override_weather_state
+0002d640 g     O .data	00000100 FILENAME_ENCODING
+0000ec58 g     F .text	00000074 push_delayed_item
+000196e8 g     F .text	000000b4 slingshot_upgrade
+00021bc8 g     F .text	000001fc Sram_CopySave
+00019048 g     F .text	00000054 resolve_text_small_keys_cmg
+000295ed g     O .data	00000001 float_precision
+00029ca0 g     O .data	00001710 item_draw_table
+00020db0 g     F .text	0000004c health_and_magic_refill
 02000e00 g       *ABS*	00000000 z64_EquippedItemOutlineTex
-0001d49c g     F .text	00000048 Seeded_Rand_Centered
-00010980 g     F .text	000000d4 draw_b
-00011038 g     F .text	000000a4 draw_ddown
-00015dbc g     F .text	000000f0 set_silver_rupee_flags
-00022498 g       .rodata	00000000 FONT_RESOURCE_END
-0001319c g     F .text	000001d0 draw_gi_blue_fire_candle
-00029966 g     O .data	00000001 bk_display
+00020f18 g     F .text	0000006c Seeded_Rand_Centered
+00011ed8 g     F .text	00000120 draw_b
+00012814 g     F .text	000000f0 draw_ddown
+0001813c g     F .text	00000124 set_silver_rupee_flags
+00026838 g       .rodata	00000000 FONT_RESOURCE_END
+00014f40 g     F .text	000001f8 draw_gi_blue_fire_candle
+0002dd82 g     O .data	00000001 bk_display
 80a872d0 g       *ABS*	00000000 OVL_EnOkarinaTag_Action2
-0001e870 g     F .text	00000018 get_texture
-0001ecb0 g     F .text	000000b0 SaveFile_NextOwnedTradeItem
-0001e680 g     F .text	000001c0 draw_int_size
-00015aec g     F .text	00000008 no_effect
-0002526c g     O .data	0000006c bosses
-00018dd4 g     F .text	00000044 shooting_gallery_message
+00022620 g     F .text	00000034 get_texture
+00022c74 g     F .text	000000c8 SaveFile_NextOwnedTradeItem
+000223dc g     F .text	000001e8 draw_int_size
+00017d20 g     F .text	0000001c no_effect
+00029624 g     O .data	0000006c bosses
+0001bbac g     F .text	00000060 shooting_gallery_message
 00000000         *UND*	00000000 CFG_RAINBOW_SWORD_INNER_ENABLED
-0001e5c0 g     F .text	00000090 text_print_size
-00044258 g     O .data	00000001 curr_scene_setup
-00029b50 g     O .data	00000c80 alt_overrides
-0001f1c0 g     F .text	00000160 SetupMaskShopHelloDialogOverride
-00025818 g     O .data	00000010 medals_sprite
-000107ec g     F .text	0000004c draw_x_stick
-0000ac9c g     F .text	00000084 interpolate
-00016ccc g     F .text	00000084 bow_upgrade
+000222d0 g     F .text	000000b4 text_print_size
+000486f0 g     O .data	00000001 curr_scene_setup
+0002df90 g     O .data	00000c80 alt_overrides
+000232c8 g     F .text	0000016c SetupMaskShopHelloDialogOverride
+00029be0 g     O .data	00000010 medals_sprite
+00011cb0 g     F .text	00000074 draw_x_stick
+0000b670 g     F .text	0000008c interpolate
+00019640 g     F .text	000000a8 bow_upgrade
 00000000         *UND*	00000000 VERSION_STRING_TXT
-000007e8 g     F .text	00000034 agony_vibrate_setup
-00015eac g     F .text	00000090 give_silver_rupee
-00025788 g     O .data	00000010 item_digit_sprite
-00018e18 g     F .text	0000003c treasure_chest_game_message
-00023504 g     O .data	000000c0 actor_categories
-0000c4e0 g     F .text	000002e0 draw_file_message
-00019204 g     F .text	000000e0 manage_mirror_shield_message
-00044110 g     O .data	00000001 shooting_gallery_show_message
-0000eacc g     F .text	00000200 Item00_KillActorIfFlagIsSet
-00001748 g     F .text	00000038 draw_debug_int
-0000de80 g     F .text	0000009c after_item_received
-000110dc g     F .text	000000a4 draw_dup
-000001f8 g     F .text	00000044 Actor_StoreFlagByIndex
+000009f4 g     F .text	00000054 agony_vibrate_setup
+00018260 g     F .text	000000d0 give_silver_rupee
+00029b50 g     O .data	00000010 item_digit_sprite
+0001bc0c g     F .text	00000058 treasure_chest_game_message
+000278b0 g     O .data	000000c0 actor_categories
+0000d054 g     F .text	00000308 draw_file_message
+0001c0a4 g     F .text	00000104 manage_mirror_shield_message
+00048568 g     O .data	00000001 shooting_gallery_show_message
+0000fc2c g     F .text	0000022c Item00_KillActorIfFlagIsSet
+00001d10 g     F .text	0000005c draw_debug_int
+0000ee84 g     F .text	000000c0 after_item_received
+00012904 g     F .text	000000e8 draw_dup
+00000290 g     F .text	00000078 Actor_StoreFlagByIndex
 00000000         *UND*	00000000 SPOILER_AVAILABLE
-00016b38 g     F .text	00000008 no_upgrade
-00019e9c g     F .text	00000228 update_navi_colors
-000067ec g     F .text	0000111c draw_world_info
-00024954 g     O .data	00000138 water_rooms
-0002024e g     O .rodata	00000001 input_icon_height
-0001d434 g     F .text	0000000c Seeded_Rand_Seed
-0001711c g     F .text	00000070 arrows_to_rupee
-00025888 g     O .data	00000004 a_note_font_glow_max
-00016974 g     F .text	00000060 resolve_text_deku_shield
-00020568 g     O .rodata	00000268 trade_quest_items
-00011d00 g     F .text	00000118 draw_gi_various_opa0_xlu1
-0002b730 g     O .data	00000010 active_override
-00025838 g     O .data	00000008 empty_dlist
+00019420 g     F .text	00000028 no_upgrade
+0001cf3c g     F .text	0000022c update_navi_colors
+0000709c g     F .text	0000119c draw_world_info
+00028d00 g     O .data	00000138 water_rooms
+0002456a g     O .rodata	00000001 input_icon_height
+00020e4c g     F .text	0000002c Seeded_Rand_Seed
+00019be4 g     F .text	00000090 arrows_to_rupee
+00029c50 g     O .data	00000004 a_note_font_glow_max
+00019170 g     F .text	00000078 resolve_text_deku_shield
+00024908 g     O .rodata	00000268 trade_quest_items
+000137d8 g     F .text	0000013c draw_gi_various_opa0_xlu1
+0002fb70 g     O .data	00000010 active_override
+00029c00 g     O .data	00000008 empty_dlist
 00000000         *UND*	00000000 CFG_BOSSES
-000441f4 g     O .data	00000004 RANDOMIZER_RNG_SEED
-0001ef68 g     F .text	00000070 IsTradeItemTraded
+00048670 g     O .data	00000004 RANDOMIZER_RNG_SEED
+00022fb0 g     F .text	00000094 IsTradeItemTraded
 00000000         *UND*	00000000 INCOMING_ITEM
-000258b0 g     O .data	00000004 c_button
-0002556c g     O .data	00000004 dungeon_count
-00015c4c g     F .text	00000014 give_dungeon_item
-00006178 g     F .text	00000128 draw_background
-00019738 g     F .text	0000003c equip_zora_tunic_message
-00016eec g     F .text	00000074 nut_upgrade
+00029c78 g     O .data	00000004 c_button
+00029924 g     O .data	00000004 dungeon_count
+00017f40 g     F .text	0000003c give_dungeon_item
+00006980 g     F .text	00000150 draw_background
+0001c718 g     F .text	00000058 equip_zora_tunic_message
+000198fc g     F .text	0000009c nut_upgrade
 80081740 g       *ABS*	00000000 func_800982FC
 00000000         *UND*	00000000 CFG_RAINBOW_NAVI_PROP_OUTER_ENABLED
-0000dc88 g     F .text	00000064 push_coop_item
-0002024d g     O .rodata	00000001 input_number_width
-00000728 g     F .text	0000008c Actor_Spawn_Hook
-00000d7c g     F .text	00000008 DoorWarp1_ForestMedallion_Overwrite
-000255b4 g     O .data	00000004 scene_fog_distance
-000173dc g     F .text	000000d0 upgrade_key_model
-0001cd0c g     F .text	00000284 draw_pot
+0000ebb0 g     F .text	000000a8 push_coop_item
+00024569 g     O .rodata	00000001 input_number_width
+000008d4 g     F .text	000000b8 Actor_Spawn_Hook
+0000110c g     F .text	0000001c DoorWarp1_ForestMedallion_Overwrite
+00029978 g     O .data	00000004 scene_fog_distance
+00019fbc g     F .text	000000f0 upgrade_key_model
+00020600 g     F .text	000002a0 draw_pot
 00000000         *UND*	00000000 CFG_BOMBCHU_TRAIL_OUTER_COLOR
-0001f0e4 g     F .text	00000068 SetBiggoronAnimationState
+0002319c g     F .text	00000084 SetBiggoronAnimationState
 800e8530 g       *ABS*	00000000 gActorOverlayTable
-0001eb74 g     F .text	0000003c SaveFile_UnsetTradeItemAsTraded
-0001ad24 g     F .text	00000024 models_reset
+00022acc g     F .text	00000058 SaveFile_UnsetTradeItemAsTraded
+0001e094 g     F .text	00000040 models_reset
 00000000         *UND*	00000000 TIME_STRING_TXT
-000007b4 g     F .text	00000008 agony_inside_radius_setup
-00014a94 g     F .text	000001ac draw_gi_c_button_vertical
-00011224 g     F .text	000000a4 draw_dright
-00012b30 g     F .text	0000016c draw_gi_scales
-000174ac g     F .text	00000e38 KaleidoScope_DrawItemSelect
-000015f0 g     F .text	0000007c draw_forest_hallway_chest_base
-00001bf4 g     F .text	0000000c debug_menu_is_drawn
-000257f8 g     O .data	00000010 quest_items_sprite
-0000dd94 g     F .text	00000070 after_key_received
-00019668 g     F .text	00000058 equip_hylian_shield_message
-0000a738 g     F .text	000000a4 EnOkarinaTag_ActionHook
+00000990 g     F .text	0000001c agony_inside_radius_setup
+00016ae4 g     F .text	000001d0 draw_gi_c_button_vertical
+00012adc g     F .text	000000e8 draw_dright
+00014818 g     F .text	0000019c draw_gi_scales
+0001a0b0 g     F .text	00000e64 KaleidoScope_DrawItemSelect
+00001b60 g     F .text	000000a8 draw_forest_hallway_chest_base
+000022ac g     F .text	00000024 debug_menu_is_drawn
+00029bc0 g     O .data	00000010 quest_items_sprite
+0000ed54 g     F .text	00000094 after_key_received
+0001c5f0 g     F .text	00000078 equip_hylian_shield_message
+0000aff0 g     F .text	000000c8 EnOkarinaTag_ActionHook
 00000000         *UND*	00000000 PLANDOMIZER_USED
-00044268 g     O .data	00000001 KAKARIKO_WEATHER_FORECAST
-0001fb94 g     F .text	0000003c heap_alloc
-0002b728 g     O .data	00000004 active_item_row
-00018384 g     F .text	0000009c after_game_state_update
+00048720 g     O .data	00000001 KAKARIKO_WEATHER_FORECAST
+00023db4 g     F .text	00000058 heap_alloc
+0002fb68 g     O .data	00000004 active_item_row
+0001afe0 g     F .text	000000b8 after_game_state_update
 00000000         *UND*	00000000 CFG_DUNGEON_INFO_REWARD_SUMMARY_ENABLE
-00029ac8 g     O .data	00000080 outgoing_queue
-0001cfdc g     F .text	0000001c draw_flying_pot_hack
-00015f3c g     F .text	000000b4 give_silver_rupee_pouch
-000010a4 g     F .text	00000024 get_chest_type
-0000a608 g     F .text	000000c8 en_item00_update_hook
-00024fd4 g     O .data	000001ba dungeon_warps
-00017300 g     F .text	00000034 health_upgrade_cap
-00007908 g     F .text	00002aa8 draw_dungeon_info
-000192e4 g     F .text	000000e0 manage_goron_tunic_message
+0002df08 g     O .data	00000080 outgoing_queue
+00020928 g     F .text	00000034 draw_flying_pot_hack
+00018330 g     F .text	000000ec give_silver_rupee_pouch
+00001520 g     F .text	00000040 get_chest_type
+0000ae5c g     F .text	000000fc en_item00_update_hook
+00029380 g     O .data	000001ba dungeon_warps
+00019e98 g     F .text	00000058 health_upgrade_cap
+00008238 g     F .text	000028ec draw_dungeon_info
+0001c1a8 g     F .text	00000104 manage_goron_tunic_message
 801043a0 g       *ABS*	00000000 z64_SfxDefaultFreqAndVolScale
-0001844c g     F .text	0000004c after_scene_init
+0001b0f0 g     F .text	0000005c after_scene_init
 00000000         *UND*	00000000 POTCRATE_SILVER_TEXTURE
-00014c40 g     F .text	000001ac draw_gi_c_button_horizontal
-00023c48 g     O .data	00000154 bosses_warps
+00016cb4 g     F .text	000001d0 draw_gi_c_button_horizontal
+00027ff4 g     O .data	00000154 bosses_warps
 80394588 g       *ABS*	00000000 KaleidoScope_DrawQuadTextureRGBA32
-0002467c g     O .data	00000138 spirit_rooms
+00028a28 g     O .data	00000138 spirit_rooms
 00000000         *UND*	00000000 SRAM_SLOTS
 00000000         *UND*	00000000 CFG_FILE_SELECT_HASH
-00020138 g     O .rodata	0000000c icon_sprites
+00024420 g     O .rodata	0000000c icon_sprites
 00000000         *UND*	00000000 OCARINAS_SHUFFLED
-0000e2c8 g     F .text	000002d8 get_item
-000121a0 g     F .text	00000144 draw_gi_various_opa10_xlu32
-00025894 g     O .data	00000004 a_note_glow_base
-000298d8 g     O .data	00000004 CHEST_SIZE_MATCH_CONTENTS
+0000f338 g     F .text	000002f4 get_item
+00013d14 g     F .text	00000174 draw_gi_various_opa10_xlu32
+00029c5c g     O .data	00000004 a_note_glow_base
+0002dce4 g     O .data	00000004 CHEST_SIZE_MATCH_CONTENTS
 00000000         *UND*	00000000 CFG_ADULT_TRADE_SHUFFLE
 00000000         *UND*	00000000 FAST_FOUNTAIN
-0002588c g     O .data	00000004 a_note_font_glow_base
-00044112 g     O .data	00000002 current_textbox_id
+00029c54 g     O .data	00000004 a_note_font_glow_base
+0004856a g     O .data	00000002 current_textbox_id
 80ae3b0c g       *ABS*	00000000 OVL_EnMd_SetMovedPos
 00000000         *UND*	00000000 CFG_RAINBOW_BOMBCHU_TRAIL_OUTER_ENABLED
 00000000         *UND*	00000000 CFG_RAINBOW_SWORD_OUTER_ENABLED
 00000000         *UND*	00000000 CFG_TYCOONS_WALLET_ENABLED
-0001600c g     F .text	0000001c give_magic
-00025778 g     O .data	00000010 linkhead_skull_sprite
-0002b720 g     O .data	00000004 active_item_text_id
-00014df4 g     F .text	000000e4 draw_gi_medallions
-00010738 g     F .text	00000014 ice_trap_is_pending
-0002b758 g     O .data	00008980 cfg_item_overrides
-00019044 g     F .text	000000e0 manage_deku_shield_message
-00025868 g     O .data	00000004 text_cursor_border_max
+00018458 g     F .text	0000003c give_magic
+00029b40 g     O .data	00000010 linkhead_skull_sprite
+0002fb60 g     O .data	00000004 active_item_text_id
+00016ea0 g     F .text	0000010c draw_gi_medallions
+00011b80 g     F .text	0000002c ice_trap_is_pending
+0002fb98 g     O .data	00008980 cfg_item_overrides
+0001be9c g     F .text	00000104 manage_deku_shield_message
+00029c30 g     O .data	00000004 text_cursor_border_max
 00000000         *UND*	00000000 DUNGEONS_SHUFFLED
 00000000         *UND*	00000000 DOT_CONDITION
-00014940 g     F .text	00000154 draw_gi_a_button
+0001696c g     F .text	00000178 draw_gi_a_button
 00000000         *UND*	00000000 CFG_BIGOCTO_OVERRIDE_KEY
 00000000         *UND*	00000000 SHUFFLE_CHEST_GAME
-0000dbfc g     F .text	0000008c push_pending_item
-00011e18 g     F .text	0000012c draw_rutos_letter
-000299b0 g     O .data	00000100 room_flags
-00015cf4 g     F .text	000000c8 give_small_key_ring
-000007bc g     F .text	0000002c agony_outside_radius_setup
+0000eaf0 g     F .text	000000c0 push_pending_item
+00013914 g     F .text	00000150 draw_rutos_letter
+0002ddf0 g     O .data	00000100 room_flags
+00018040 g     F .text	000000fc give_small_key_ring
+000009ac g     F .text	00000048 agony_outside_radius_setup
 00000000         *UND*	00000000 CFG_DPAD_DUNGEON_INFO_ENABLE
-00001c88 g     F .text	0000009c decimal_to_hex
+00002388 g     F .text	000000dc decimal_to_hex
 800206ac g       *ABS*	00000000 Flags_SetTempClear
-0001cfac g     F .text	00000030 draw_hba_pot_hack
-0001ebb0 g     F .text	00000088 SaveFile_TradeItemIsTraded
-0001b638 g     F .text	00000054 Health_IsCritical
-000244a8 g     O .data	00000104 ice_rooms
-00044108 g     O .data	00000001 zora_tunic_message
+000208d4 g     F .text	00000054 draw_hba_pot_hack
+00022b24 g     F .text	000000a4 SaveFile_TradeItemIsTraded
+0001ebe0 g     F .text	00000074 Health_IsCritical
+00028854 g     O .data	00000104 ice_rooms
+00048560 g     O .data	00000001 zora_tunic_message
 00000000         *UND*	00000000 POTCRATE_HEART_TEXTURE
-0001f14c g     F .text	0000005c ShouldSkullKidSpawn
+00023220 g     F .text	00000078 ShouldSkullKidSpawn
 80ad65ec g       *ABS*	00000000 OVL_EnKz_SetMovedPos
-0002b71c g     O .data	00000004 active_item_object_id
+0002fb5c g     O .data	00000004 active_item_object_id
 00000000         *UND*	00000000 CFG_RAINBOW_BOOM_TRAIL_INNER_ENABLED
-00016ddc g     F .text	0000009c wallet_upgrade
+0001979c g     F .text	000000c4 wallet_upgrade
 00000000         *UND*	00000000 EPONAS_SONG_NOTES
-0001a694 g     F .text	000000f4 check_skeleton
+0001d830 g     F .text	0000012c check_skeleton
 80394524 g       *ABS*	00000000 KaleidoScope_MoveCursorToSpecialPos
-0002b714 g     O .data	00000004 active_item_fast_chest
-00029b4c g     O .data	00000002 num_override_flags
-00016544 g     F .text	0000007c unlock_ocarina_note
-0002589c g     O .data	00000004 c_note_g
-0000d0d0 g     F .text	0000025c draw_file_select_hash
-00044120 g     O .data	00000004 curr_drawn_actor
-00000d4c g     F .text	0000000c DoorWarp1_IsSpiritRewardObtained
-0000e99c g     F .text	00000050 Set_NewFlag
-00010d78 g     F .text	000000d4 draw_cright
-0001a3c0 g     F .text	00000174 FindModelData
-0002587c g     O .data	00000004 c_note_font_glow_base
-000195f0 g     F .text	0000003c equip_biggoron_sword_message
-00000f20 g     F .text	0000002c set_bombchu_bowling_prize_flag
-0000ab40 g     F .text	00000098 EnWonderItem_Update_Hack
+0002fb54 g     O .data	00000004 active_item_fast_chest
+0002df8c g     O .data	00000002 num_override_flags
+00018bb8 g     F .text	0000009c unlock_ocarina_note
+00029c64 g     O .data	00000004 c_note_g
+0000dd04 g     F .text	00000280 draw_file_select_hash
+00048590 g     O .data	00000004 curr_drawn_actor
+00001070 g     F .text	00000024 DoorWarp1_IsSpiritRewardObtained
+0000faa0 g     F .text	0000006c Set_NewFlag
+00012434 g     F .text	00000120 draw_cright
+0001d4cc g     F .text	000001b4 FindModelData
+00029c44 g     O .data	00000004 c_note_font_glow_base
+0001c540 g     F .text	00000058 equip_biggoron_sword_message
+0000134c g     F .text	0000004c set_bombchu_bowling_prize_flag
+0000b4b0 g     F .text	000000e0 EnWonderItem_Update_Hack
 00000000         *UND*	00000000 MW_PROGRESSIVE_ITEMS_STATE
-00000f4c g     F .text	00000158 get_chest_override
-00000d6c g     F .text	00000008 DoorWarp1_GoronRuby_Overwrite
+000013a0 g     F .text	00000180 get_chest_override
+000010d4 g     F .text	0000001c DoorWarp1_GoronRuby_Overwrite
 00000000         *UND*	00000000 POTCRATE_TEXTURES_MATCH_CONTENTS
 80027090 g       *ABS*	00000000 Actor_SetColorFilter
-00010ef0 g     F .text	000000a4 draw_l
-00004560 g     F .text	00000724 handle_dpad
+0001263c g     F .text	000000f0 draw_l
+00004d70 g     F .text	00000704 handle_dpad
 00000000         *UND*	00000000 START_TWINROVA_FIGHT
-0000ff04 g     F .text	000000f8 sprite_draw
+00011230 g     F .text	00000130 sprite_draw
 00000000         *UND*	00000000 CFG_BOOM_TRAIL_OUTER_COLOR
-000243d8 g     O .data	000000d0 hideout_rooms
-00029965 g     O .data	00000001 world_display
+00028784 g     O .data	000000d0 hideout_rooms
+0002dd81 g     O .data	00000001 world_display
 8002060c g       *ABS*	00000000 Flags_GetTreasure
-000257a8 g     O .data	00000010 key_rupee_clock_sprite
+00029b70 g     O .data	00000010 key_rupee_clock_sprite
 800206c8 g       *ABS*	00000000 Flags_UnsetTempClear
-00015bf4 g     F .text	00000020 give_biggoron_sword
-0001d408 g     F .text	0000002c Seeded_Rand_Next
-0000da98 g     F .text	000000c8 push_outgoing_override
+00017e98 g     F .text	00000044 give_biggoron_sword
+00020e00 g     F .text	0000004c Seeded_Rand_Next
+0000e934 g     F .text	000000f4 push_outgoing_override
 80020640 g       *ABS*	00000000 Flags_GetClear
-0000f424 g     F .text	00000070 give_sarias_gift
+0001064c g     F .text	0000008c give_sarias_gift
 808d5564 g       *ABS*	00000000 OVL_BgTreemouth_func_808BC6F8
-00016058 g     F .text	00000018 give_quest_item
-000247b4 g     O .data	000001a0 shadow_rooms
+00018504 g     F .text	0000003c give_quest_item
+00028b60 g     O .data	000001a0 shadow_rooms
 00000000         *UND*	00000000 CFG_RAINBOW_NAVI_ENEMY_OUTER_ENABLED
-000298f8 g     O .data	00000001 show_textbox_id
-0004410c g     O .data	00000001 deku_shield_message
-00025880 g     O .data	00000004 c_note_glow_max
+0002dd08 g     O .data	00000001 show_textbox_id
+00048564 g     O .data	00000001 deku_shield_message
+00029c48 g     O .data	00000004 c_note_glow_max
 00000000         *UND*	00000000 CFG_SLOWDOWN_MUSIC_WHEN_LOWHP
-0001af08 g     F .text	0000005c heart_piece_draw
+0001e320 g     F .text	00000090 heart_piece_draw
 00000000         *UND*	00000000 CFG_RAINBOW_BOMBCHU_TRAIL_INNER_ENABLED
-0001cbfc g     F .text	00000110 BgSpot18Basket_Heartpiecerupee_DropHook
-0001ea30 g     F .text	0000003c SaveFile_UnsetTradeItemAsOwned
-000122e4 g     F .text	0000015c draw_gi_bullet_bags
-00029964 g     O .data	00000001 boss_display
-00006658 g     F .text	00000098 is_bk_displayed
-0000f5d8 g     F .text	000002c0 sprite_load
-00011578 g     F .text	000000a4 draw_gi_sold_out
-00013558 g     F .text	000001d8 draw_gi_fairy
-000002c0 g     F .text	00000164 Actor_StoreChestType
-00025828 g     O .data	00000010 stones_sprite
+000204bc g     F .text	00000144 BgSpot18Basket_Heartpiecerupee_DropHook
+00022914 g     F .text	00000058 SaveFile_UnsetTradeItemAsOwned
+00013e88 g     F .text	0000018c draw_gi_bullet_bags
+0002dd80 g     O .data	00000001 boss_display
+00006ed0 g     F .text	000000a4 is_bk_displayed
+00010890 g     F .text	000002e8 sprite_load
+00012f08 g     F .text	000000c8 draw_gi_sold_out
+00015354 g     F .text	00000204 draw_gi_fairy
+000003b4 g     F .text	00000174 Actor_StoreChestType
+00029bf0 g     O .data	00000010 stones_sprite
 00000000         *UND*	00000000 NO_COLLECTIBLE_HEARTS
 00000000         *UND*	00000000 OUTGOING_KEY
-000235c4 g     O .data	00000682 items_debug
+00027970 g     O .data	00000682 items_debug
 80020510 g       *ABS*	00000000 Flags_UnsetSwitch
-0004410a g     O .data	00000001 mirror_shield_message
-000203b8 g     O .rodata	00000004 text_width
-0002559c g     O .data	00000014 extern_ctxt
-0001ee10 g     F .text	00000100 UpdateTradeEquips
-00018e54 g     F .text	000000f8 manage_kokiri_sword_message
-0001718c g     F .text	00000070 bombs_to_rupee
-00025870 g     O .data	00000004 text_cursor_inner_max
-000258a4 g     O .data	00000004 a_note_b
-000201c0 g     O .rodata	00000001 REQUIRED_PENDING_FRAMES
-000298d0 g     O .data	00000004 EXTRA_BOWLING_SHUFFLE
-00014dec g     F .text	00000008 draw_gi_nothing
-0002961c g     O .data	00000040 num_to_bits
+00048562 g     O .data	00000001 mirror_shield_message
+000246f0 g     O .rodata	00000004 text_width
+00029960 g     O .data	00000014 extern_ctxt
+00022e04 g     F .text	00000118 UpdateTradeEquips
+0001bc64 g     F .text	0000011c manage_kokiri_sword_message
+00019c74 g     F .text	00000090 bombs_to_rupee
+00029c38 g     O .data	00000004 text_cursor_inner_max
+00029c6c g     O .data	00000004 a_note_b
+000244c0 g     O .rodata	00000001 REQUIRED_PENDING_FRAMES
+0002dcd0 g     O .data	00000004 EXTRA_BOWLING_SHUFFLE
+00016e84 g     F .text	0000001c draw_gi_nothing
+0002da10 g     O .data	00000040 num_to_bits
 00000000         *UND*	00000000 Gameplay_InitSkybox
-000340e8 g     O .data	00010000 randoGfxPools
+00038528 g     O .data	00010000 randoGfxPools
 00001000 g       *ABS*	00000000 TRIFORCE_SPRITE_RESOURCE_SIZE
-00025840 g     O .data	00000028 setup_db
-00018dac g     F .text	00000028 grab_textbox_id
-0001aa60 g     F .text	00000060 get_object
-00015b00 g     F .text	000000bc give_triforce_piece
-00027108 g     O .data	0000215c item_table
+00029c08 g     O .data	00000028 setup_db
+0001bb60 g     F .text	0000004c grab_textbox_id
+0001dcbc g     F .text	00000080 get_object
+00017d68 g     F .text	000000d8 give_triforce_piece
+0002b4e0 g     O .data	0000215c item_table
 00000000         *UND*	00000000 CFG_UNINVERT_YAXIS_IN_FIRST_PERSON_CAMERA
 00000000         *UND*	00000000 CFG_DUNGEON_PRECOMPLETED
-000257e8 g     O .data	00000010 font_sprite
-00000424 g     F .text	0000004c Actor_After_UpdateAll_Hack
-0001ab0c g     F .text	00000068 scale_top_matrix
-0000de04 g     F .text	0000007c pop_ice_trap
-000127bc g     F .text	00000118 draw_gi_recovery_heart
-00025248 g     O .data	00000009 reward_rows
-000165c0 g     F .text	00000060 effect_progressive_bomb_bag
-0001fc14 g     F .text	0000003c resolve_overlay_addr
-00029ab0 g     O .data	00000010 collectible_override
+00029bb0 g     O .data	00000010 font_sprite
+00000528 g     F .text	0000007c Actor_After_UpdateAll_Hack
+0001ddb8 g     F .text	0000008c scale_top_matrix
+0000ede8 g     F .text	0000009c pop_ice_trap
+00014420 g     F .text	00000144 draw_gi_recovery_heart
+00029600 g     O .data	00000009 reward_rows
+00018c54 g     F .text	00000094 effect_progressive_bomb_bag
+00023e74 g     F .text	0000005c resolve_overlay_addr
+0002def0 g     O .data	00000010 collectible_override
 00000000         *UND*	00000000 TWINROVA_ACTION_TIMER
-0001e1fc g     F .text	000000d8 Sram_EraseSave
-0001a174 g     F .text	00000048 update_misc_colors
-000441fa g     O .data	00000001 GANON_BOSS_KEY_CONDITION
-000042f0 g     F .text	0000012c DemoEffect_DrawJewel_Hook
-0000f5ac g     F .text	0000002c sprite_bytes
-0001ed60 g     F .text	000000b0 SaveFile_PrevOwnedTradeItem
-000258a0 g     O .data	00000004 c_note_r
+00021dc4 g     F .text	00000100 Sram_EraseSave
+0001d23c g     F .text	00000064 update_misc_colors
+00048682 g     O .data	00000001 GANON_BOSS_KEY_CONDITION
+00004a80 g     F .text	00000160 DemoEffect_DrawJewel_Hook
+00010844 g     F .text	0000004c sprite_bytes
+00022d3c g     F .text	000000c8 SaveFile_PrevOwnedTradeItem
+00029c68 g     O .data	00000004 c_note_r
 00000000         *UND*	00000000 CFG_C_BUTTON_COLOR
-000207d0 g       .rodata	00000000 DPAD_RESOURCE
-00016c44 g     F .text	00000088 bomb_bag_upgrade
+00024b70 g       .rodata	00000000 DPAD_RESOURCE
+00019594 g     F .text	000000ac bomb_bag_upgrade
 00000000         *UND*	00000000 CFG_SONG_NAME_STATE
 00000000         *UND*	00000000 TCG_REQUIRES_LENS
-0000fbdc g     F .text	00000328 sprite_texture_4b
-0002965c g     O .data	00000004 Sram_InitNewSave
-00018594 g     F .text	00000090 Message_AddCharacter
-000017b8 g     F .text	00000324 draw_timeofday
-00020558 g     O .rodata	00000004 FONT_CHAR_TEX_HEIGHT
-00016fd4 g     F .text	0000006c magic_upgrade
-00025748 g     O .data	00000010 buttons_sprite
-00016a88 g     F .text	00000030 resolve_item_text_id
-0000d858 g     F .text	0000005c lookup_override_by_newflag
-0000a3f8 g     F .text	00000064 EnBox_LoadObject
-00025728 g     O .data	00000004 loaded_scene_room_setup
-00016bbc g     F .text	00000088 strength_upgrade
-000193c4 g     F .text	000000e0 manage_zora_tunic_message
-0001aa38 g     F .text	00000028 load_object
-0001e2d4 g     F .text	0000006c Save_Write_Hook
-00017094 g     F .text	00000088 ocarina_upgrade
-00012440 g     F .text	00000160 draw_gi_small_rupees
-00016ab8 g     F .text	00000054 resolve_upgrades
-0001c84c g     F .text	0000004c c_block_ocarina
-000066f0 g     F .text	000000fc draw_boss_key
-000010c8 g     F .text	00000224 set_chest_texture
+00010ee8 g     F .text	00000348 sprite_texture_4b
+0002da50 g     O .data	00000004 Sram_InitNewSave
+0001b270 g     F .text	000000c0 Message_AddCharacter
+00001dc8 g     F .text	00000360 draw_timeofday
+000248f4 g     O .rodata	00000004 FONT_CHAR_TEX_HEIGHT
+00019a34 g     F .text	00000094 magic_upgrade
+00029b10 g     O .data	00000010 buttons_sprite
+000192fc g     F .text	00000050 resolve_item_text_id
+0000e660 g     F .text	00000080 lookup_override_by_newflag
+0000abb0 g     F .text	0000008c EnBox_LoadObject
+00029af4 g     O .data	00000004 loaded_scene_room_setup
+000194e8 g     F .text	000000ac strength_upgrade
+0001c2ac g     F .text	00000104 manage_zora_tunic_message
+0001dc74 g     F .text	00000048 load_object
+00021ec4 g     F .text	0000009c Save_Write_Hook
+00019b34 g     F .text	000000b0 ocarina_upgrade
+00014014 g     F .text	00000198 draw_gi_small_rupees
+0001934c g     F .text	0000007c resolve_upgrades
+00020040 g     F .text	00000068 c_block_ocarina
+00006f74 g     F .text	00000128 draw_boss_key
+00001560 g     F .text	0000024c set_chest_texture
 80079764 g       *ABS*	00000000 Player_SetEquipmentData
-000257b8 g     O .data	00000010 song_note_sprite
+00029b80 g     O .data	00000010 song_note_sprite
 00000000         *UND*	00000000 CFG_A_NOTE_COLOR
 00000000         *UND*	00000000 DemoEffect_DrawJewel_AfterHook
-0001d538 g     F .text	000001d0 give_sage_gifts
-000258c4 g     O .data	00000004 normal_no_dd
-0000152c g     F .text	000000a8 should_draw_forest_hallway_chest
-000258b4 g     O .data	00000004 b_button
-0001b5dc g     F .text	0000005c bowling_heart_piece_draw
-0001d708 g     F .text	000000b0 Save_Open
-0001010c g     F .text	00000244 gfx_init
-0000d448 g     F .text	0000002c override_flags_init
-00010838 g     F .text	00000078 draw_y_stick
-00020234 g     O .rodata	00000006 defaultDDHeart
-000194a4 g     F .text	00000114 display_misc_messages
+00021008 g     F .text	000001f8 give_sage_gifts
+00029c8c g     O .data	00000004 normal_no_dd
+00001a60 g     F .text	000000c4 should_draw_forest_hallway_chest
+00029c7c g     O .data	00000004 b_button
+0001eb4c g     F .text	00000090 bowling_heart_piece_draw
+00021200 g     F .text	000000d0 Save_Open
+000114e4 g     F .text	00000274 gfx_init
+0000e0f0 g     F .text	0000004c override_flags_init
+00011d24 g     F .text	000000a0 draw_y_stick
+0002454c g     O .rodata	00000006 defaultDDHeart
+0001c3b0 g     F .text	0000013c display_misc_messages
 800f7d50 g       *ABS*	00000000 sSetupDL
-0001ffa8 g     O .rodata	00000001 debug_text_height
-00020068 g     O .rodata	00000042 freecam_modes
-00015af4 g     F .text	0000000c full_heal
+0002426c g     O .rodata	00000001 debug_text_height
+00024340 g     O .rodata	00000042 freecam_modes
+00017d3c g     F .text	0000002c full_heal
 800f8f34 g       *ABS*	00000000 gItemSlots
-00025898 g     O .data	00000004 c_note_b
-00001b40 g     F .text	000000b4 get_flag
-00000b64 g     F .text	00000078 DoorWarp1_PlayerInRange
-0000f348 g     F .text	000000dc get_skulltula_token
+00029c60 g     O .data	00000004 c_note_b
+000021d4 g     F .text	000000d8 get_flag
+00000e60 g     F .text	0000007c DoorWarp1_PlayerInRange
+00010540 g     F .text	0000010c get_skulltula_token
 00000000         *UND*	00000000 CFG_RAINBOW_NAVI_IDLE_INNER_ENABLED
-00044200 g     O .data	00000058 extended_savectx
-00015768 g     F .text	000000d4 draw_gi_xlu_with_flame
-0001632c g     F .text	00000118 move_mido_or_open_mouth
-0000f494 g     F .text	000000bc fairy_ocarina_getitem
-000169d4 g     F .text	00000024 resolve_text_progressive_bomb_bag
-000169f8 g     F .text	00000024 resolve_text_progressive_bow
-0001074c g     F .text	00000018 push_pending_ice_trap
-000256d8 g     O .data	00000001 password_index
-00024dcc g     O .data	000000d0 dc_rooms
-00000020 g     F .text	000000bc Actor_BuildFlag
-00010e4c g     F .text	000000a4 draw_z
+00048690 g     O .data	00000058 extended_savectx
+000178e4 g     F .text	00000100 draw_gi_xlu_with_flame
+00018904 g     F .text	00000144 move_mido_or_open_mouth
+000106d8 g     F .text	000000e8 fairy_ocarina_getitem
+000191e8 g     F .text	0000003c resolve_text_progressive_bomb_bag
+00019224 g     F .text	0000003c resolve_text_progressive_bow
+00011bac g     F .text	00000038 push_pending_ice_trap
+00029aa0 g     O .data	00000001 password_index
+00029178 g     O .data	000000d0 dc_rooms
+0000005c g     F .text	000000f0 Actor_BuildFlag
+00012554 g     F .text	000000e8 draw_z
 00000000         *UND*	00000000 CFG_DUNGEON_INFO_REWARD_ENABLE
-0001b48c g     F .text	00000150 bowling_bomb_bag_draw
-0001c290 g     F .text	000001c4 ObjKibako2_Draw
+0001e9dc g     F .text	00000170 bowling_bomb_bag_draw
+0001f99c g     F .text	000001f0 ObjKibako2_Draw
 00000000         *UND*	00000000 WORLD_STRING_TXT
 80104394 g       *ABS*	00000000 z64_SfxDefaultPos
-0002024c g     O .rodata	00000001 input_number_height
-0000a45c g     F .text	000000c8 EnItem00_OutgoingAction
+00024568 g     O .rodata	00000001 input_number_height
+0000ac40 g     F .text	0000010c EnItem00_OutgoingAction
 00000000         *UND*	00000000 CFG_DUNGEON_ENTRANCES
-0000d814 g     F .text	00000044 get_override_search_key_by_newflag
+0000e5f0 g     F .text	00000070 get_override_search_key_by_newflag
 800206e8 g       *ABS*	00000000 Flags_GetCollectible
-00018f4c g     F .text	000000f8 manage_biggoron_sword_message
-0001d440 g     F .text	00000014 Seeded_Reset
-000258c0 g     O .data	00000004 beating_dd
-0000081c g     F .text	00000154 draw_agony_graphic
-000171fc g     F .text	00000078 seeds_to_rupee
-000113ac g     F .text	00000070 is_hook_static
-0001604c g     F .text	0000000c give_fairy_ocarina
+0001bd80 g     F .text	0000011c manage_biggoron_sword_message
+00020e78 g     F .text	00000034 Seeded_Reset
+00029c88 g     O .data	00000004 beating_dd
+00000a48 g     F .text	00000188 draw_agony_graphic
+00019d04 g     F .text	00000098 seeds_to_rupee
+00012cd0 g     F .text	00000090 is_hook_static
+000184d8 g     F .text	0000002c give_fairy_ocarina
 8039eab8 g       *ABS*	00000000 z64_sEquipMoveTimer
-0001add0 g     F .text	00000048 lookup_model
-00044101 g     O .data	00000001 OPEN_KAKARIKO
-00029b48 g     O .data	00000004 collectible_override_flags
+0001e18c g     F .text	00000078 lookup_model
+00048541 g     O .data	00000001 OPEN_KAKARIKO
+0002df88 g     O .data	00000004 collectible_override_flags
 00000000         *UND*	00000000 CFG_DUNGEON_INFO_REWARD_WORLDS_ENABLE
-00044109 g     O .data	00000001 goron_tunic_message
-000242a0 g     O .data	00000138 gtg_rooms
-0001a1bc g     F .text	00000204 draw_illegal_model_text
+00048561 g     O .data	00000001 goron_tunic_message
+0002864c g     O .data	00000138 gtg_rooms
+0001d2a0 g     F .text	0000022c draw_illegal_model_text
 00000000         *UND*	00000000 CHEST_LENS_ONLY
-000252d8 g     O .data	00000294 dungeons
-00025190 g     O .data	000000b0 menu_categories
+00029690 g     O .data	00000294 dungeons
+0002953c g     O .data	000000b0 menu_categories
 00000000         *UND*	00000000 CFG_CUSTOM_MESSAGE_2
-00044119 g     O .data	00000001 child_safe
+00048581 g     O .data	00000001 child_safe
 00000000         *UND*	00000000 CFG_DUNGEON_INFO_ENABLE
 801043a8 g       *ABS*	00000000 z64_SfxDefaultReverb
 00000000         *UND*	00000000 CFG_DUNGEON_IS_MQ
-00044118 g     O .data	00000001 missing_dlist
-0002b74c g     O .data	00000004 dummy_actor
-00019818 g     F .text	000001a4 update_boomerang_trail_colors
-0002055c g     O .rodata	00000004 FONT_CHAR_TEX_WIDTH
+00048580 g     O .data	00000001 missing_dlist
+0002fb8c g     O .data	00000004 dummy_actor
+0001c834 g     F .text	000001ec update_boomerang_trail_colors
+000248f8 g     O .rodata	00000004 FONT_CHAR_TEX_WIDTH
 800204d0 g       *ABS*	00000000 Flags_SetSwitch
 00000000         *UND*	00000000 CFG_RAINBOW_NAVI_NPC_OUTER_ENABLED
-00014394 g     F .text	000002d4 draw_gi_boss_altflip
+00016314 g     F .text	00000328 draw_gi_boss_altflip
 00000000         *UND*	00000000 CFG_DUNGEON_INFO_REWARD_NEED_COMPASS
 80394b00 g       *ABS*	00000000 KaleidoScope_DrawCursor
 800f8d2c g       *ABS*	00000000 z64_ItemIcons
-00025874 g     O .data	00000004 text_cursor_inner_base
+00029c3c g     O .data	00000004 text_cursor_inner_base
 80020554 g       *ABS*	00000000 Flags_GetUnknown
 00000000         *UND*	00000000 REWARDS_AS_ITEMS
-000299a4 g     O .data	00000006 buffer_password
+0002ddd0 g     O .data	00000006 buffer_password
 00000000         *UND*	00000000 CUSTOM_KEY_MODELS
 00000000         *UND*	00000000 EnItem00_Init
-0001e650 g     F .text	00000030 text_print
-0001e9dc g     F .text	0000001c IsAdultTradeItem
-00016200 g     F .text	00000018 give_bombchus
-0001d0cc g     F .text	000000e8 EnTuboTrap_DropCollectible_Hack
-0001ad48 g     F .text	00000088 lookup_model_by_override
-00025884 g     O .data	00000004 c_note_glow_base
-0001d4e4 g     F .text	00000054 countSetBitsRec
-00024d30 g     O .data	0000009c jabu_rooms
-00020fd0 g       .rodata	00000000 FONT_RESOURCE
+00022384 g     F .text	00000058 text_print
+00022880 g     F .text	00000040 IsAdultTradeItem
+00018764 g     F .text	0000003c give_bombchus
+00020a5c g     F .text	00000110 EnTuboTrap_DropCollectible_Hack
+0001e0d4 g     F .text	000000b8 lookup_model_by_override
+00029c4c g     O .data	00000004 c_note_glow_base
+00020f90 g     F .text	00000078 countSetBitsRec
+000290dc g     O .data	0000009c jabu_rooms
+00025370 g       .rodata	00000000 FONT_RESOURCE
 800aa6ec g       *ABS*	00000000 Matrix_Push
 00000000         *UND*	00000000 POTCRATE_GOLD_TEXTURE
 8038ef94 g       *ABS*	00000000 KaleidoScope_SetCursorVtx
-000441f8 g     O .data	00000002 GANON_BOSS_KEY_CONDITION_COUNT
+00048680 g     O .data	00000002 GANON_BOSS_KEY_CONDITION_COUNT
 800ce7b4 g       *ABS*	00000000 sprintf
-00015bbc g     F .text	00000038 give_tycoon_wallet
+00017e40 g     F .text	00000058 give_tycoon_wallet
 00000000         *UND*	00000000 CFG_RAINBOW_TUNIC_ENABLED
-000299aa g     O .data	00000002 cooldown
-0002586c g     O .data	00000004 text_cursor_border_base
-0002b750 g     O .data	00000004 item_overrides_count
-00013938 g     F .text	0000013c draw_gi_song_notes
+0002ddd6 g     O .data	00000002 cooldown
+00029c34 g     O .data	00000004 text_cursor_border_base
+0002fb90 g     O .data	00000004 item_overrides_count
+00015790 g     F .text	00000168 draw_gi_song_notes
 00000000         *UND*	00000000 CFG_BOOM_TRAIL_INNER_COLOR
-0001cff8 g     F .text	000000d4 ObjTsubo_SpawnCollectible_Hack
-00001adc g     F .text	00000064 draw_textbox_ids
-000117d8 g     F .text	000000f0 draw_gi_various_opa1023
-0001e998 g     F .text	00000018 GetTradeItemMax
-0001e980 g     F .text	00000018 GetTradeItemMin
-0000e0f0 g     F .text	000001d8 handle_pending_items
-00017040 g     F .text	00000054 bombchu_upgrade
-00024134 g     O .data	0000016c ganon_rooms
-000140c0 g     F .text	000002d4 draw_gi_boss_altered
+0002095c g     F .text	00000100 ObjTsubo_SpawnCollectible_Hack
+00002128 g     F .text	000000ac draw_textbox_ids
+000131d4 g     F .text	00000120 draw_gi_various_opa1023
+0002280c g     F .text	00000030 GetTradeItemMax
+000227dc g     F .text	00000030 GetTradeItemMin
+0000f140 g     F .text	000001f8 handle_pending_items
+00019ac8 g     F .text	0000006c bombchu_upgrade
+000284e0 g     O .data	0000016c ganon_rooms
+00015fec g     F .text	00000328 draw_gi_boss_altered
 80020674 g       *ABS*	00000000 Flags_UnsetClear
-00000670 g     F .text	000000b8 Player_SpawnEntry_Hack
-00025240 g     O .data	00000001 menu_cooldown
-0001ac48 g     F .text	00000090 draw_model
+00000804 g     F .text	000000d0 Player_SpawnEntry_Hack
+000295ec g     O .data	00000001 menu_cooldown
+0001df68 g     F .text	000000c4 draw_model
 00000000         *UND*	00000000 CFG_DUNGEON_INFO_SILVER_RUPEES
-0001e340 g     F .text	000000b4 Save_Init_Write_Hook
-000245ac g     O .data	000000d0 botw_rooms
-0001608c g     F .text	00000018 give_bean_pack
+00021f60 g     F .text	000000e4 Save_Init_Write_Hook
+00028958 g     O .data	000000d0 botw_rooms
+0001856c g     F .text	00000038 give_bean_pack
 00000000         *UND*	00000000 Actor_Spawn_Continue
-0001e9b0 g     F .text	0000002c IsTradeItem
-000118c8 g     F .text	00000150 draw_gi_wallets
-0001ae18 g     F .text	000000f0 shop_draw
-0001c8dc g     F .text	00000114 BgHakaTubo_DropCollectible_Hack
-00001c00 g     F .text	00000088 manage_debug_inputs
-00019c28 g     F .text	00000274 get_bombchu_back_color
-0000ea70 g     F .text	0000005c Room_Change_Actor_Kill_Hack
-0001da04 g     F .text	00000628 Sram_VerifyAndLoadAllSaves
+0002283c g     F .text	00000044 IsTradeItem
+000132f4 g     F .text	00000180 draw_gi_wallets
+0001e204 g     F .text	0000011c shop_draw
+00020100 g     F .text	00000148 BgHakaTubo_DropCollectible_Hack
+000022d0 g     F .text	000000b8 manage_debug_inputs
+0001ccc8 g     F .text	00000274 get_bombchu_back_color
+0000fbac g     F .text	00000080 Room_Change_Actor_Kill_Hack
+0002157c g     F .text	0000064c Sram_VerifyAndLoadAllSaves
 80000df0 g       *ABS*	00000000 DmaMgr_RequestSync
 800d6110 g       *ABS*	00000000 Message_ShouldAdvance
-000255b0 g     O .data	00000004 last_fog_distance
+00029974 g     O .data	00000004 last_fog_distance
 00000000         *UND*	00000000 FREE_BOMBCHU_DROPS
-00017334 g     F .text	000000a8 bombchus_to_bag
-0002023c g     O .rodata	00000006 defaultHeart
-00044104 g     O .data	00000004 ENABLED_MAX_UPGRADE_ITEM
-0000fffc g     F .text	0000000c rando_display_buffer_init
-0002b710 g     O .data	00000002 incoming_junk
-000258a8 g     O .data	00000004 a_note_g
-000182e4 g     F .text	00000044 c_init
+00019ef0 g     F .text	000000cc bombchus_to_bag
+00024554 g     O .rodata	00000006 defaultHeart
+00048550 g     O .data	00000004 ENABLED_MAX_UPGRADE_ITEM
+00011360 g     F .text	00000028 rando_display_buffer_init
+0002fb50 g     O .data	00000002 incoming_junk
+00029c70 g     O .data	00000004 a_note_g
+0001af20 g     F .text	00000054 c_init
 00000000         *UND*	00000000 CHEST_GILDED_TEXTURE
-0001f320 g     F .text	00000264 TryPaybackMaskOverride
-0001b68c g     F .text	00000180 manage_music_changes
+00023434 g     F .text	0000028c TryPaybackMaskOverride
+0001ec54 g     F .text	00000190 manage_music_changes
 00000000         *UND*	00000000 CFG_SPEEDUP_MUSIC_FOR_LAST_TRIFORCE_PIECE
 00000000         *UND*	00000000 CFG_RAINBOW_BOOM_TRAIL_OUTER_ENABLED
-000257c8 g     O .data	00000010 triforce_sprite
-00000570 g     F .text	00000100 Actor_SpawnEntry_Hack
+00029b90 g     O .data	00000010 triforce_sprite
+000006dc g     F .text	00000128 Actor_SpawnEntry_Hack
 00000000         *UND*	00000000 EXTERN_DAMAGE_MULTIPLYER
-00044102 g     O .data	00000001 MAX_RUPEES
-0000e5ac g     F .text	00000384 get_xflag_bit_offset
-0001b0f0 g     F .text	0000039c item_etcetera_draw
-00025758 g     O .data	00000010 ocarina_button_sprite
+00048542 g     O .data	00000001 MAX_RUPEES
+0000f654 g     F .text	000003c4 get_xflag_bit_offset
+0001e610 g     F .text	000003cc item_etcetera_draw
+00029b20 g     O .data	00000010 ocarina_button_sprite
 8039eab0 g       *ABS*	00000000 z64_sEquipState
-0001c454 g     F .text	0000011c Obj_Mure3_RupeeCircle_DropRupee
-000166e0 g     F .text	000000b0 resolve_text_silver_rupees
+0001fb90 g     F .text	00000148 Obj_Mure3_RupeeCircle_DropRupee
+00018e10 g     F .text	000000d0 resolve_text_silver_rupees
 00000000         *UND*	00000000 CHEST_GOLD_TEXTURE
 00000000         *UND*	00000000 SPEED_MULTIPLIER
-00016914 g     F .text	00000060 resolve_text_kokiri_sword
-0000b614 g     F .text	00000e70 draw_file_icons
-0001e9f8 g     F .text	00000038 SaveFile_SetTradeItemAsOwned
-0002b724 g     O .data	00000004 active_item_action_id
-0004410f g     O .data	00000001 treasure_chest_game_show_message
-0000c844 g     F .text	00000040 is_buffer_password_clear
-0002a7d0 g     O .data	00000bb8 xflag_room_blob
-0000df1c g     F .text	000001d4 try_pending_item
+000190f8 g     F .text	00000078 resolve_text_kokiri_sword
+0000c0dc g     F .text	00000ee8 draw_file_icons
+000228c0 g     F .text	00000054 SaveFile_SetTradeItemAsOwned
+0002fb64 g     O .data	00000004 active_item_action_id
+00048567 g     O .data	00000001 treasure_chest_game_show_message
+0000d414 g     F .text	00000064 is_buffer_password_clear
+0002ec10 g     O .data	00000bb8 xflag_room_blob
+0000ef44 g     F .text	000001fc try_pending_item
 000014c8 g       *ABS*	00000000 FONT_RESOURCE_SIZE
-0001591c g     F .text	00000198 draw_ice_trap
-0001161c g     F .text	00000120 draw_gi_compass
-000296e0 g     O .data	000001f0 texture_table
+00017af0 g     F .text	000001c4 draw_ice_trap
+00012fd0 g     F .text	00000144 draw_gi_compass
+0002dae0 g     O .data	000001f0 texture_table
 80081294 g       *ABS*	00000000 Inventory_ChangeUpgrade
-000160a4 g     F .text	0000002c fill_wallet_upgrade
-0000e930 g     F .text	0000006c Get_NewFlag
-000114b8 g     F .text	000000c0 draw_gi_eggs_and_medallions
-000164c4 g     F .text	00000080 handle_deku_shield
-00044264 g     O .data	00000004 heap_next
-00004288 g     F .text	00000068 debug_utilities
+000185a4 g     F .text	0000004c fill_wallet_upgrade
+0000fa18 g     F .text	00000088 Get_NewFlag
+00012e20 g     F .text	000000e8 draw_gi_eggs_and_medallions
+00018b00 g     F .text	000000b8 handle_deku_shield
+00048710 g     O .data	00000004 heap_next
+000049ec g     F .text	0000008c debug_utilities
 00000000         *UND*	00000000 MW_PROGRESSIVE_ITEMS_ENABLE
-00016070 g     F .text	0000001c ice_trap_effect
-0001ec74 g     F .text	0000003c SaveFile_MaskIsPaid
-00013730 g     F .text	00000208 draw_gi_poe_bottles
-00018498 g     F .text	000000fc c_equipment_menu_slot_filled
+00018540 g     F .text	0000002c ice_trap_effect
+00022c20 g     F .text	00000054 SaveFile_MaskIsPaid
+00015558 g     F .text	00000238 draw_gi_poe_bottles
+0001b150 g     F .text	00000120 c_equipment_menu_slot_filled
 00000000         *UND*	00000000 FAST_CHESTS
-0000441c g     F .text	000000ac has_items_for_door_of_time
-000044c8 g     F .text	00000098 DemoKankyo_CutsceneFlags_Get_Hook
+00004be0 g     F .text	000000c4 has_items_for_door_of_time
+00004ca4 g     F .text	000000c4 DemoKankyo_CutsceneFlags_Get_Hook
 00000000         *UND*	00000000 CURR_ACTOR_SPAWN_INDEX
-00015c14 g     F .text	00000038 give_bottle
-000234a4 g     O .data	00000060 flag_categories
+00017edc g     F .text	00000064 give_bottle
+00027850 g     O .data	00000060 flag_categories
 00000000         *UND*	00000000 SOA_UNLOCKS_POTCRATE_TEXTURE
 800205c8 g       *ABS*	00000000 Flags_UnsetUnknown
-00000000 g     F .text	00000018 after_spawn_override_silver_rupee
+00000000 g     F .text	00000038 after_spawn_override_silver_rupee
 00000000         *UND*	00000000 CFG_DUNGEON_INFO_REWARD_NEED_ALTAR
-00025768 g     O .data	00000010 heart_sprite
-00010afc g     F .text	000000d4 draw_cdown
-00000dc8 g     F .text	00000158 select_bombchu_bowling_prize
-0000d654 g     F .text	000000f8 lookup_override_by_key
-000440f0 g     O .data	00000010 rando_overlay_db
-00010ca4 g     F .text	000000d4 draw_cleft
-0001a788 g     F .text	00000244 check_model_skeletons
-0000e5a0 g     F .text	0000000c reset_collectible_mutex
-0002b744 g     O .data	00000008 drop_collectible_override_flag
-0000a8f0 g     F .text	00000250 EnWonderItem_DropCollectible_Hack
+00029b30 g     O .data	00000010 heart_sprite
+000120e4 g     F .text	00000118 draw_cdown
+000011e0 g     F .text	0000016c select_bombchu_bowling_prize
+0000e36c g     F .text	00000160 lookup_override_by_key
+00048530 g     O .data	00000010 rando_overlay_db
+0001231c g     F .text	00000118 draw_cleft
+0001d95c g     F .text	0000027c check_model_skeletons
+0000f62c g     F .text	00000028 reset_collectible_mutex
+0002fb84 g     O .data	00000008 drop_collectible_override_flag
+0000b240 g     F .text	00000270 EnWonderItem_DropCollectible_Hack
 00000000         *UND*	00000000 SHUFFLE_SILVER_RUPEES
-0001a9cc g     F .text	0000006c load_object_file
-0000ed58 g     F .text	00000264 get_override_drop_id
-0000d8b4 g     F .text	0000005c resolve_alternative_flag
-000129dc g     F .text	00000154 draw_gi_magic_spells
+0001dbe0 g     F .text	00000094 load_object_file
+0000fef4 g     F .text	00000278 get_override_drop_id
+0000e6e0 g     F .text	00000080 resolve_alternative_flag
+00014698 g     F .text	00000180 draw_gi_magic_spells
 8038c9a0 g       *ABS*	00000000 Player_UseItem
-0001bf28 g     F .text	000001b0 ObjKibako_Draw
-0000db60 g     F .text	0000009c move_outgoing_queue
-00006310 g     F .text	00000348 draw_silver_rupee_count
+0001f5b0 g     F .text	000001d8 ObjKibako_Draw
+0000ea28 g     F .text	000000c8 move_outgoing_queue
+00006b60 g     F .text	00000370 draw_silver_rupee_count
 00000000         *UND*	00000000 CFG_RAINBOW_NAVI_NPC_INNER_ENABLED
-00029364 g     O .data	000000fc childSkeleton
-000298d4 g     O .data	00000004 CHEST_SIZE_TEXTURE
-00000da0 g     F .text	00000018 DoorWarp1_WaterMedallion_Overwrite
+0002d740 g     O .data	000000fc childSkeleton
+0002dce0 g     O .data	00000004 CHEST_SIZE_TEXTURE
+00001168 g     F .text	00000038 DoorWarp1_WaterMedallion_Overwrite
 00000000         *UND*	00000000 CHEST_SKULL_TEXTURE
-0004410d g     O .data	00000001 biggoron_sword_message
-0001ab74 g     F .text	0000007c draw_model_low_level
-0001336c g     F .text	000001ec draw_gi_fairy_lantern
-0001c1ac g     F .text	000000e4 ObjKibako2_SpawnCollectible_Hack
-0001c7b0 g     F .text	0000009c enitem00_set_link_incoming_item_id
-00012e6c g     F .text	000001a4 draw_gi_mirror_shield
+00048565 g     O .data	00000001 biggoron_sword_message
+0001de44 g     F .text	000000a8 draw_model_low_level
+00015138 g     F .text	0000021c draw_gi_fairy_lantern
+0001f890 g     F .text	0000010c ObjKibako2_SpawnCollectible_Hack
+0001ff68 g     F .text	000000cc enitem00_set_link_incoming_item_id
+00014bbc g     F .text	000001d0 draw_gi_mirror_shield
 00000000         *UND*	00000000 PLAYER_NAMES
-000112c8 g     F .text	000000e4 draw_input_viewer
-000108b0 g     F .text	000000d0 draw_a
-0001efd8 g     F .text	0000010c Inventory_ReplaceItem_Override
+00012bc4 g     F .text	0000010c draw_input_viewer
+00011dc4 g     F .text	00000114 draw_a
+00023044 g     F .text	00000158 Inventory_ReplaceItem_Override
 00000000         *UND*	00000000 CFG_DUNGEON_INFO_MQ_NEED_MAP
-0001e4b4 g     F .text	000000c4 get_current_scene_setup_number
-0001be3c g     F .text	000000ec ObjComb_Update
+00022150 g     F .text	00000108 get_current_scene_setup_number
+0001f4ac g     F .text	00000100 ObjComb_Update
 8005991c g       *ABS*	00000000 CutsceneFlags_Get
-00015ab4 g     F .text	00000038 base_draw_gi_model
+00017cc0 g     F .text	00000058 base_draw_gi_model
 00000000         *UND*	00000000 OUTGOING_ITEM
-000240cc g     O .data	00000068 dungeon_rooms
+00028478 g     O .data	00000068 dungeon_rooms
 8039eaa0 g       *ABS*	00000000 z64_AmmoItems
-0001eaa4 g     F .text	00000098 SaveFile_UpdateShiftableItem
-0001f1a8 g     F .text	00000018 IsCuccoGivenToCuccoLady
-00044100 g     O .data	00000001 COMPLETE_MASK_QUEST
+000229bc g     F .text	000000bc SaveFile_UpdateShiftableItem
+00023298 g     F .text	00000030 IsCuccoGivenToCuccoLady
+00048540 g     O .data	00000001 COMPLETE_MASK_QUEST
 00000000         *UND*	00000000 CFG_MAGIC_COLOR
-0001b038 g     F .text	0000005c skull_token_draw
-0000e9ec g     F .text	00000084 Item_DropCollectible_Room_Hack
-0001eb3c g     F .text	00000038 SaveFile_SetTradeItemAsTraded
-0000a5ac g     F .text	0000005c EnItem00_Init_Hook
-00000db8 g     F .text	00000008 DoorWarp1_SpiritMedallion_Overwrite
+0001e4f0 g     F .text	00000090 skull_token_draw
+0000fb0c g     F .text	000000a0 Item_DropCollectible_Room_Hack
+00022a78 g     F .text	00000054 SaveFile_SetTradeItemAsTraded
+0000ade0 g     F .text	0000007c EnItem00_Init_Hook
+000011a0 g     F .text	0000001c DoorWarp1_SpiritMedallion_Overwrite
 80394200 g       *ABS*	00000000 KaleidoScope_QuadTextureIA8
 00000000         *UND*	00000000 CFG_TEXT_CURSOR_COLOR
-000000dc g     F .text	0000011c Actor_StoreFlag
-00013a74 g     F .text	0000019c draw_gi_small_keys
-000013e8 g     F .text	000000fc draw_chest_lid
-000256dc g     O .data	00000040 hash_symbols
-0001c898 g     F .text	00000044 can_spawn_epona
-00023498 g       .rodata	00000000 TRIFORCE_SPRITE_RESOURCE_END
-000196c0 g     F .text	0000003c equip_mirror_shield_message
-00018878 g     F .text	00000534 Message_Decode_Additional_Control_Codes
-0000ad20 g     F .text	00000018 extern_scene_init
-0000a6d0 g     F .text	00000068 EnItem00_Draw_Hook
-0001aac0 g     F .text	0000004c set_object_segment
-00000970 g     F .text	000001f4 draw_agony
-0001681c g     F .text	00000088 resolve_text_small_keys
-0001fb80 g     F .text	00000014 heap_init
-0000166c g     F .text	000000dc draw_forest_hallway_chest_lid
-0001583c g     F .text	000000e0 draw_gi_deku_nut_with_flame
+0000014c g     F .text	00000144 Actor_StoreFlag
+000158f8 g     F .text	000001c4 draw_gi_small_keys
+000018d0 g     F .text	00000124 draw_chest_lid
+00029aa4 g     O .data	00000040 hash_symbols
+000200a8 g     F .text	00000058 can_spawn_epona
+00027838 g       .rodata	00000000 TRIFORCE_SPRITE_RESOURCE_END
+0001c668 g     F .text	00000058 equip_mirror_shield_message
+0001b604 g     F .text	0000055c Message_Decode_Additional_Control_Codes
+0000b6fc g     F .text	00000034 extern_scene_init
+0000af58 g     F .text	0000008c EnItem00_Draw_Hook
+0001dd3c g     F .text	0000007c set_object_segment
+00000bd0 g     F .text	00000290 draw_agony
+00018f98 g     F .text	000000b0 resolve_text_small_keys
+00023d80 g     F .text	00000034 heap_init
+00001c08 g     F .text	00000108 draw_forest_hallway_chest_lid
+000179e4 g     F .text	0000010c draw_gi_deku_nut_with_flame
 8039eab4 g       *ABS*	00000000 z64_sEquipAnimTimer
-0001a5ac g     F .text	000000e8 FindHierarchy
+0001d71c g     F .text	00000114 FindHierarchy
 00000000         *UND*	00000000 EQUIPMENT_TEXTBOX
 00000000         *UND*	00000000 CFG_RAINBOW_NAVI_PROP_INNER_ENABLED
-0001afdc g     F .text	0000005c heart_container_draw
-0002b740 g     O .data	00000004 spawn_actor_with_flag
-0001141c g     F .text	0000009c draw_gi_bombchu_and_masks
-00044124 g     O .data	000000c0 object_slots
-00023d9c g     O .data	00000330 overworld_warps
+0001e460 g     F .text	00000090 heart_container_draw
+0002fb80 g     O .data	00000004 spawn_actor_with_flag
+00012d60 g     F .text	000000c0 draw_gi_bombchu_and_masks
+00048594 g     O .data	000000c0 object_slots
+00028148 g     O .data	00000330 overworld_warps
 800c7684 g       *ABS*	00000000 Audio_StopCurrentMusic
-00015c60 g     F .text	00000094 give_small_key
-000299ac g     O .data	00000002 tentatives
+00017f7c g     F .text	000000c4 give_small_key
+0002ddd8 g     O .data	00000002 tentatives
 00000000         *UND*	00000000 CFG_DUNGEON_INFO_MQ_ENABLE
 00000000         *UND*	00000000 POTCRATE_SKULL_TEXTURE
-000015d4 g     F .text	0000001c get_dummy_chest
-0002572c g     O .data	00000015 items
-00012c9c g     F .text	000001d0 draw_gi_potions
-00025798 g     O .data	00000010 rupee_digit_sprite
+00001b24 g     F .text	0000003c get_dummy_chest
+00029af8 g     O .data	00000015 items
+000149b4 g     F .text	00000208 draw_gi_potions
+00029b60 g     O .data	00000010 rupee_digit_sprite
 00000000         *UND*	00000000 C_HEAP
-0000f068 g     F .text	000002e0 item_give_collectible
-0001d1b4 g     F .text	0000022c get_rainbow_color
+00010240 g     F .text	00000300 item_give_collectible
+00020b70 g     F .text	00000238 get_rainbow_color
 00000000         *UND*	00000000 CFG_BOMBCHU_TRAIL_INNER_COLOR
-00016620 g     F .text	00000060 effect_progressive_bow
-00024bf8 g     O .data	00000138 forest_rooms
+00018ce8 g     F .text	00000094 effect_progressive_bow
+00028fa4 g     O .data	00000138 forest_rooms
 00000000         *UND*	00000000 KEYRING_BOSSKEY_CONDITION
-0000d500 g     F .text	00000154 get_override_search_key
-000299ae g     O .data	00000001 NO_ESCAPE_SEQUENCE
-0000da44 g     F .text	00000054 clear_override
+0000e1f0 g     F .text	0000017c get_override_search_key
+0002dde0 g     O .data	00000001 NO_ESCAPE_SEQUENCE
+0000e8c4 g     F .text	00000070 clear_override
 8039f114 g       *ABS*	00000000 z64_SlotAgeReqs
-0001fad8 g     F .text	000000a8 manage_uninvert_yaxis
-00011180 g     F .text	000000a4 draw_dleft
-00011f44 g     F .text	00000130 draw_gi_coins_and_cuccos
-0000dd38 g     F .text	0000005c pop_pending_item
-0001962c g     F .text	0000003c equip_deku_shield_message
-000298e0 g     O .data	00000018 input_local_copy
-0001d454 g     F .text	00000048 Seeded_Rand_ZeroOne
-000168d8 g     F .text	0000003c resolve_text_keyrings
+00023cb0 g     F .text	000000d0 manage_uninvert_yaxis
+000129ec g     F .text	000000f0 draw_dleft
+00013a64 g     F .text	00000154 draw_gi_coins_and_cuccos
+0000eccc g     F .text	00000088 pop_pending_item
+0001c598 g     F .text	00000058 equip_deku_shield_message
+0002dcf0 g     O .data	00000018 input_local_copy
+00020eac g     F .text	0000006c Seeded_Rand_ZeroOne
+0001909c g     F .text	0000005c resolve_text_keyrings
 8038ea10 g       *ABS*	00000000 KaleidoScope_DrawAmmoCount
-00010bd0 g     F .text	000000d4 draw_cup
-0001b80c g     F .text	000003e4 display_song_name
-0001879c g     F .text	000000dc Message_AddFileName
-000014e4 g     F .text	00000048 draw_chest
+000121fc g     F .text	00000120 draw_cup
+0001ede4 g     F .text	00000404 display_song_name
+0001b4fc g     F .text	00000108 Message_AddFileName
+000019f4 g     F .text	0000006c draw_chest
 80a87088 g       *ABS*	00000000 OVL_EnOkarinaTag_Action1
 00000000         *UND*	00000000 CFG_A_BUTTON_COLOR
 80081130 g       *ABS*	00000000 Inventory_ChangeEquipment
-0002b388 g     O .data	000002bc xflag_room_table
+0002f7c8 g     O .data	000002bc xflag_room_table
 00000000         *UND*	00000000 FIX_BROKEN_DROPS
 00000000         *UND*	00000000 GET_ITEM_SEQ_ID
-0000f550 g     F .text	0000005c sprite_bytes_per_tile
-00016a40 g     F .text	00000048 get_item_row
-0000c7c0 g     F .text	00000084 is_saved_password_clear
-000298f9 g     O .data	00000001 show_clock
-000153c8 g     F .text	000003a0 draw_gi_magic_meter
-00000d84 g     F .text	0000001c DoorWarp1_FireMedallion_Overwrite
+000107c0 g     F .text	00000084 sprite_bytes_per_tile
+0001929c g     F .text	00000060 get_item_row
+0000d360 g     F .text	000000b4 is_saved_password_clear
+0002dd09 g     O .data	00000001 show_clock
+00017510 g     F .text	000003d4 draw_gi_magic_meter
+00001128 g     F .text	00000040 DoorWarp1_FireMedallion_Overwrite
 00000000         *UND*	00000000 DISABLE_TIMERS
-0001fbd0 g     F .text	00000044 file_init
-0001a0c4 g     F .text	000000b0 update_tunic_colors
-00029ac0 g     O .data	00000004 collectible_mutex
-00020228 g     O .rodata	0000000c rupee_colors
-00016218 g     F .text	0000001c trade_quest_upgrade
-00022498 g       .rodata	00000000 TRIFORCE_SPRITE_RESOURCE
+00023e0c g     F .text	00000068 file_init
+0001d168 g     F .text	000000d4 update_tunic_colors
+0002df00 g     O .data	00000004 collectible_mutex
+00024540 g     O .rodata	0000000c rupee_colors
+000187a0 g     F .text	00000038 trade_quest_upgrade
+00026838 g       .rodata	00000000 TRIFORCE_SPRITE_RESOURCE
 00000000         *UND*	00000000 EXTENDED_OBJECT_TABLE
-00010a54 g     F .text	000000a8 draw_start
-0001f5ec g     F .text	000004d8 draw_triforce_count
-00016234 g     F .text	000000f8 handle_fast_rutos_letter
+00011ff8 g     F .text	000000ec draw_start
+0002376c g     F .text	00000510 draw_triforce_count
+000187d8 g     F .text	0000012c handle_fast_rutos_letter
 00000000         *UND*	00000000 PLAYER_NAME_ID
-0000023c g     F .text	00000084 get_newflag_override
+00000308 g     F .text	000000ac get_newflag_override
 800d6218 g       *ABS*	00000000 Message_CloseTextbox
-0001e8dc g     F .text	00000020 GetTradeItemIndex
+000226d0 g     F .text	00000048 GetTradeItemIndex
 800aa724 g       *ABS*	00000000 Matrix_Pop
 00000000         *UND*	00000000 CFG_TUNIC_COLORS
-0002955c g     O .data	000000bc bgm_sequence_ids
-000012ec g     F .text	000000fc draw_chest_base
-00018718 g     F .text	00000084 Message_AddString
+0002d940 g     O .data	000000bc bgm_sequence_ids
+000017ac g     F .text	00000124 draw_chest_base
+0001b450 g     F .text	000000ac Message_AddString
 00000000         *UND*	00000000 TRIFORCE_HUNT_ENABLED
-000128d4 g     F .text	00000108 draw_gi_fish_bottle
-00000d64 g     F .text	00000008 DoorWarp1_KokiriEmerald_Overwrite
-0001acd8 g     F .text	0000004c models_init
-00010008 g     F .text	00000038 rando_display_buffer_reset
-000270e4 g     O .data	00000022 key_counts
+00014564 g     F .text	00000134 draw_gi_fish_bottle
+000010b8 g     F .text	0000001c DoorWarp1_KokiriEmerald_Overwrite
+0001e02c g     F .text	00000068 models_init
+00011388 g     F .text	0000005c rando_display_buffer_reset
+0002b4b8 g     O .data	00000022 key_counts
 
 

@@ -30,6 +30,7 @@
 * Fix a potential generator failure when running multiple instances of the generator in parallel.
 * Fix dual hints hinting locations in precompleted dungeons
 * Fix a rare Wii VC crash
+* Fix a softlock caused by Sun's Songs being randomized to have notes with duration 0 when using `Randomize Ocarina Song Notes`
 
 ## Other changes
 * Python 3.9 through 3.12 are no longer supported.
