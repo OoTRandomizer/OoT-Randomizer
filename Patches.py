@@ -1155,7 +1155,7 @@ def patch_rom(spoiler: Spoiler, world: World, rom: Rom) -> Rom:
     if world.dungeon_mq['Ganons Castle']:
         mq_scenes.append(13)
 
-    patch_files(scenes, mq_scenes)
+    patch_files(scenes, mq_scenes, rom)
 
     # Set the hylian shield discount for the seed
     possible_discounts = [0x0005, 0x000A, 0x000F, 0x0014, 0x0019, 0x001E, 0x0023, 0x0028]
