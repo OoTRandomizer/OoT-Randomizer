@@ -183,11 +183,13 @@ def write_map_data(rom: Rom, scene_id: int, minimap_data, floormap_data) -> None
             cur += 0x26
 
 
-def patch_files(scenes: Scenes, mq_scenes: list[int]) -> None:
+def patch_files(scenes: Scenes, mq_scenes: list[int], rom: Rom) -> None:
     patch_data = get_json()
     for scene in patch_data:
         if scene['Id'] in mq_scenes:
             scenes[scene['Id']].apply_mq_patch(scene)
+            if 'Minimaps' in scene and 'Floormaps' in scene:
+                write_map_data(rom, scene['Id'], scene['Minimaps'], scene['Floormaps'])
 
 
 def get_json() -> Any:
